@@ -10031,11 +10031,11 @@
     "aka": [
       "TRX"
     ],
-    "description": "Traxary 是一个 UNIT3D fork（traxary 平台）的私有 PT 站，目前为 Beta 阶段（适配待验证）",
+    "description": "Traxary 是一个 UNIT3D fork（traxary 平台）的私有 PT 站（站点已关闭）",
     "tags": [],
     "type": "private",
     "schema": "Unit3D",
-    "isDead": false,
+    "isDead": true,
     "urls": [
       "https://beta.traxary.com/"
     ],

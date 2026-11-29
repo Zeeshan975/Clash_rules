@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites) (Domain Provider Format)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-11-28 10:02:07 UTC
-# Total Domains: 298
+# Updated: 2026-11-29 10:04:45 UTC
+# Total Domains: 297
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -272,7 +272,6 @@ payload:
   - '+.torrentleech.org' # TorrentLeech
   - '+.totheglory.im' # ToTheGlory
   - '+.trancetraffic.com' # TranceTraffic
-  - '+.traxary.com' # Traxary
   - '+.tu88.men' # TU88
   - '+.turkseed.com' # TURKSEED
   - '+.tv-vault.me' # TV-Vault
