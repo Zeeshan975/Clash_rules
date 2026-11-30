@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-11-29 10:04:45 UTC
-# Total Rules: 786
+# Updated: 2026-11-30 11:21:50 UTC
+# Total Rules: 787
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -780,6 +780,7 @@ payload:
   - DOMAIN-SUFFIX,yts.mx # YTS
   - DOMAIN-SUFFIX,yts.ninjaproxy1.com # YTS
   - DOMAIN-SUFFIX,yts.proxyninja.org # YTS
+  - DOMAIN-SUFFIX,yts.pw # YTS
   - DOMAIN-SUFFIX,yts.torrentbay.st # YTS
   - DOMAIN-SUFFIX,yts.torrentsbay.org # YTS
   - DOMAIN-SUFFIX,yu-scene.net # YUSCENE

@@ -8682,9 +8682,10 @@
     "schema": "",
     "isDead": false,
     "urls": [
-      "https://sosulki.bosk.cc/"
+      "https://sosulka.bosk.cc/"
     ],
     "legacyUrls": [
+      "https://sosulki.bosk.cc/",
       "http://sosulki.net/",
       "http://sosulki.com/",
       "https://sosulki.com/",
@@ -10963,9 +10964,10 @@
     "schema": "",
     "isDead": false,
     "urls": [
-      "https://yts.gg/"
+      "https://yts.pw/"
     ],
     "legacyUrls": [
+      "https://yts.gg/",
       "https://yts.mx/",
       "https://yts.bz/",
       "https://yts.am/",
@@ -10977,7 +10979,7 @@
       "https://yts.proxyninja.org/"
     ],
     "activeDomains": [
-      "yts.gg"
+      "yts.pw"
     ],
     "allDomains": [
       "yts.ag",
@@ -10988,6 +10990,7 @@
       "yts.mx",
       "yts.ninjaproxy1.com",
       "yts.proxyninja.org",
+      "yts.pw",
       "yts.torrentbay.st",
       "yts.torrentsbay.org"
     ]
