@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites) (Domain Provider Format)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-04 02:59:52 UTC
-# Total Domains: 787
+# Updated: 2026-12-05 10:26:44 UTC
+# Total Domains: 788
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -482,6 +482,7 @@ payload:
   - '+.pterclub.com' # PTer
   - '+.pterclub.net' # PTer
   - '+.ptfans.cc' # PTFans
+  - '+.pthive.site' # PT Hive
   - '+.pthome.net' # PTHome
   - '+.ptlao.top' # PTLAO
   - '+.ptlgs.org' # PTLGS
