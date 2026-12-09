@@ -10962,16 +10962,19 @@
     ],
     "type": "private",
     "schema": "NexusPHP",
-    "isDead": true,
+    "isDead": false,
     "urls": [
+      "https://pt.yinghuapt.top/"
+    ],
+    "legacyUrls": [
       "https://pt.ying.us.kg/"
     ],
-    "legacyUrls": [],
     "activeDomains": [
-      "ying.us.kg"
+      "yinghuapt.top"
     ],
     "allDomains": [
-      "ying.us.kg"
+      "ying.us.kg",
+      "yinghuapt.top"
     ]
   },
   {

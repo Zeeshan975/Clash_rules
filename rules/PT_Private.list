@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-08 12:59:35 UTC
-# Total Rules: 298
+# Updated: 2026-12-09 14:33:59 UTC
+# Total Rules: 299
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -296,6 +296,7 @@ DOMAIN-SUFFIX,xingyungept.org # 星陨阁
 DOMAIN-SUFFIX,xloli.cc # ilolicon
 DOMAIN-SUFFIX,xzt.me # 音乐乌托邦
 DOMAIN-SUFFIX,yemapt.org # YemaPT
+DOMAIN-SUFFIX,yinghuapt.top # 樱花
 DOMAIN-SUFFIX,yu-scene.net # YUSCENE
 DOMAIN-SUFFIX,yzyy.asia # YzYY
 DOMAIN-SUFFIX,yzyy.org # YzYY

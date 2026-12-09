@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-08 12:59:35 UTC
-# Total Domains: 451
+# Updated: 2026-12-09 14:33:59 UTC
+# Total Domains: 452
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -448,6 +448,7 @@ payload:
   - '+.xxxtor.com' # xxxtor
   - '+.xzt.me' # 音乐乌托邦
   - '+.yemapt.org' # YemaPT
+  - '+.yinghuapt.top' # 樱花
   - '+.yts.pw' # YTS
   - '+.yu-scene.net' # YUSCENE
   - '+.yzyy.asia' # YzYY
