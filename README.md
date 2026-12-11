@@ -1,8 +1,8 @@
 # PT Sites Clash Rules (PT站 Clash 分流规则)
 
 [![GitHub stars](https://img.shields.io/github/stars/Zeeshan975/Clash_rules?style=social)](https://github.com/Zeeshan975/Clash_rules)
-[![Total Sites](https://img.shields.io/badge/Total%20Sites-421-brightgreen.svg)](https://github.com/Zeeshan975/Clash_rules)
-[![Active Sites](https://img.shields.io/badge/Active%20Sites-332-blue.svg)](https://github.com/Zeeshan975/Clash_rules)
+[![Total Sites](https://img.shields.io/badge/Total%20Sites-422-brightgreen.svg)](https://github.com/Zeeshan975/Clash_rules)
+[![Active Sites](https://img.shields.io/badge/Active%20Sites-333-blue.svg)](https://github.com/Zeeshan975/Clash_rules)
 [![Rules](https://img.shields.io/badge/Clash%20Rules-452%20Domains-orange.svg)](https://github.com/Zeeshan975/Clash_rules)
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Daily-blueviolet.svg)](https://github.com/Zeeshan975/Clash_rules/actions)
 
@@ -14,10 +14,10 @@
 
 | 类别 | 站点数量 | 域名规则数 | 说明 |
 | :--- | :---: | :---: | :--- |
-| **全量活跃站点 (`PT`)** | **332** | **452** | 包含所有正常运营的私有 PT 与公开 BT 站点（推荐） |
-| **私有 PT 站 (`PT_Private`)** | **254** | **299** | 仅包含私有 PT 站点（推荐绑定直连 `DIRECT`，防止跳 IP 封号） |
-| **公开 BT 站 (`PT_Public`)** | **78** | **153** | 包含 1337x, Nyaa, E-Hentai, ACG.RIP 等公开 BT 索引站 |
-| **归档全量库 (`PT_All`)** | **421** | **789** | 包含历史曾用域名及已关闭的站点 (89 个已关站) |
+| **全量活跃站点 (`PT`)** | **333** | **452** | 包含所有正常运营的私有 PT 与公开 BT 站点（推荐） |
+| **私有 PT 站 (`PT_Private`)** | **255** | **300** | 仅包含私有 PT 站点（推荐绑定直连 `DIRECT`，防止跳 IP 封号） |
+| **公开 BT 站 (`PT_Public`)** | **78** | **152** | 包含 1337x, Nyaa, E-Hentai, ACG.RIP 等公开 BT 索引站 |
+| **归档全量库 (`PT_All`)** | **422** | **802** | 包含历史曾用域名及已关闭的站点 (89 个已关站) |
 
 ---
 

@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites) (Domain Provider Format)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-10 16:39:34 UTC
-# Total Domains: 299
+# Updated: 2026-12-11 17:54:06 UTC
+# Total Domains: 300
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -172,6 +172,7 @@ payload:
   - '+.nebulance.io' # Nebulance
   - '+.nexushd.org' # NexusHD
   - '+.nicept.net' # NicePT
+  - '+.nightbloom.cx' # NightBloom
   - '+.njtupt.top' # 浦园
   - '+.nordicbytes.org' # NordicBytes
   - '+.nordicq.org' # NordicQuality
@@ -280,7 +281,7 @@ payload:
   - '+.ubits.club' # UBits
   - '+.uhddolby.com' # UHDDolby
   - '+.ultrahd.net' # UltraHD
-  - '+.unwalled.cc' # Unwalled
+  - '+.unwalled.me' # Unwalled
   - '+.upload.cx' # ULCX
   - '+.upxin.net' # HDU
   - '+.usefultrash.net' # ABTorrents

@@ -1,6 +1,6 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-10 16:39:34 UTC
+# Updated: 2026-12-11 17:54:06 UTC
 # Total Domains: 452
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
@@ -98,7 +98,7 @@ payload:
   - '+.cyanbug.net' # CyanBug
   - '+.damag.net' # DaMagNet
   - '+.danishbytes.club' # DanishBytes
-  - '+.darkfox.ws' # World-torrent
+  - '+.darkfox8.cc' # World-torrent
   - '+.darkland.top' # Darkland
   - '+.darkpeers.org' # darkpeers
   - '+.datascene.xyz' # DataScene
@@ -214,6 +214,7 @@ payload:
   - '+.limetorrents.torrentsbay.org' # LimeTorrents
   - '+.linuxtracker.org' # LinuxTracker
   - '+.longpt.org' # LongPT
+  - '+.looptorrent.net' # VST Torrentz
   - '+.losslessclub.com' # LosslessClub
   - '+.lp-bits.com' # LP-Bits
   - '+.lst.gg' # LST
@@ -246,6 +247,7 @@ payload:
   - '+.newstudio.tv' # NewStudio
   - '+.nexushd.org' # NexusHD
   - '+.nicept.net' # NicePT
+  - '+.nightbloom.cx' # NightBloom
   - '+.njtupt.top' # 浦园
   - '+.nnmclub.to' # NoNaMe Club
   - '+.nordicbytes.org' # NordicBytes
@@ -255,7 +257,6 @@ payload:
   - '+.nyaa.mom' # Nyaa
   - '+.nyaa.si' # Nyaa
   - '+.nyaa.wiki' # Nyaa
-  - '+.officiel.cc' # World-torrent
   - '+.okpt.net' # OKPT
   - '+.oldtoons.world' # OldToonsWorld
   - '+.onejav.com' # OneJAV
@@ -267,7 +268,7 @@ payload:
   - '+.our.kelu.one' # Kelu
   - '+.ourbits.club' # OurBits
   - '+.ourhelp.club' # OurBits
-  - '+.oxtorrent.ws' # World-torrent
+  - '+.oxtorrent8.cc' # World-torrent
   - '+.pandacd.io' # PandaCD
   - '+.pandapt.net' # PandaPT
   - '+.passthepopcorn.me' # PassThePopcorn
@@ -374,7 +375,7 @@ payload:
   - '+.torlock.com' # Torlock
   - '+.torrent.desi' # DesiTorrents
   - '+.torrent9.to' # Torrent9
-  - '+.torrent911.pw' # World-torrent
+  - '+.torrent911.mom' # World-torrent
   - '+.torrentday.com' # TorrentsTD
   - '+.torrentday.cool' # TorrentsTD
   - '+.torrentday.it' # TorrentsTD
@@ -398,8 +399,8 @@ payload:
   - '+.torrentmac.net' # Mac Torrents Download
   - '+.torrentparadise.cl' # Torrent Paradise
   - '+.torrents-csv.com' # Torrents-CSV
-  - '+.torrentsome273.com' # Torrentsome
-  - '+.torrenttip253.top' # Torrenttip
+  - '+.torrentsome276.com' # Torrentsome
+  - '+.torrenttip256.top' # Torrenttip
   - '+.totheglory.im' # ToTheGlory
   - '+.tpb.party' # The Pirate Bay
   - '+.tpb.proxyninja.org' # The Pirate Bay
@@ -415,22 +416,21 @@ payload:
   - '+.uhddolby.com' # UHDDolby
   - '+.uindex.org' # UIndex
   - '+.ultrahd.net' # UltraHD
-  - '+.unwalled.cc' # Unwalled
+  - '+.unwalled.me' # Unwalled
   - '+.upload.cx' # ULCX
   - '+.upxin.net' # HDU
   - '+.usefultrash.net' # ABTorrents
   - '+.vclib.online' # VC-Lib
-  - '+.vidlox.ws' # World-torrent
+  - '+.vidlox.mom' # World-torrent
   - '+.vsthouse.ru' # VSTHouse
   - '+.vstorrent.org' # VSTorrent
-  - '+.vsttorrentz.net' # VST Torrentz
   - '+.wiiii.dpdns.org' # LongPT
-  - '+.wikibox.ws' # World-torrent
+  - '+.wikibox.mom' # World-torrent
   - '+.wintersakura.net' # WinterSakura
-  - '+.workino.ws' # World-torrent
+  - '+.workino.mom' # World-torrent
   - '+.workisboring.net' # TorrentsTD
   - '+.world-in-hd.net' # WiHD
-  - '+.worldivx.ws' # World-torrent
+  - '+.worldivx.mom' # World-torrent
   - '+.wuji.me' # 0Magnet
   - '+.x1337x.cc' # 1337x
   - '+.x1337x.eu' # 1337x

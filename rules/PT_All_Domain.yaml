@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites) (Domain Provider Format)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-10 16:39:34 UTC
-# Total Domains: 789
+# Updated: 2026-12-11 17:54:06 UTC
+# Total Domains: 802
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -156,6 +156,7 @@ payload:
   - '+.danishbytes2.org' # DanishBytes
   - '+.darkfox.run' # World-torrent
   - '+.darkfox.ws' # World-torrent
+  - '+.darkfox8.cc' # World-torrent
   - '+.darkland.top' # Darkland
   - '+.darkpeers.org' # darkpeers
   - '+.datascene.net' # DataScene
@@ -412,6 +413,7 @@ payload:
   - '+.newworld.plus' # iHDBits
   - '+.nexushd.org' # NexusHD
   - '+.nicept.net' # NicePT
+  - '+.nightbloom.cx' # NightBloom
   - '+.njtupt.top' # 浦园
   - '+.nnm-club.me' # NoNaMe Club
   - '+.nnm-club.name' # NoNaMe Club
@@ -440,6 +442,7 @@ payload:
   - '+.ourhelp.club' # OurBits
   - '+.oxtorrent.run' # World-torrent
   - '+.oxtorrent.ws' # World-torrent
+  - '+.oxtorrent8.cc' # World-torrent
   - '+.pandacd.io' # PandaCD
   - '+.pandapt.net' # PandaPT
   - '+.passthepopcorn.me' # PassThePopcorn
@@ -616,6 +619,7 @@ payload:
   - '+.torrent9.se' # Torrent9
   - '+.torrent9.site' # Torrent9
   - '+.torrent9.to' # Torrent9
+  - '+.torrent911.mom' # World-torrent
   - '+.torrent911.pw' # World-torrent
   - '+.torrent911.run' # World-torrent
   - '+.torrentday.com' # TorrentsTD
@@ -674,7 +678,9 @@ payload:
   - '+.torrentsome270.com' # Torrentsome
   - '+.torrentsome271.com' # Torrentsome
   - '+.torrentsome272.com' # Torrentsome
-  - '+.torrentsome273.com' # Torrentsome
+  - '+.torrentsome274.com' # Torrentsome
+  - '+.torrentsome275.com' # Torrentsome
+  - '+.torrentsome276.com' # Torrentsome
   - '+.torrenttip232.top' # Torrenttip
   - '+.torrenttip233.top' # Torrenttip
   - '+.torrenttip234.top' # Torrenttip
@@ -696,7 +702,9 @@ payload:
   - '+.torrenttip250.top' # Torrenttip
   - '+.torrenttip251.top' # Torrenttip
   - '+.torrenttip252.top' # Torrenttip
-  - '+.torrenttip253.top' # Torrenttip
+  - '+.torrenttip254.top' # Torrenttip
+  - '+.torrenttip255.top' # Torrenttip
+  - '+.torrenttip256.top' # Torrenttip
   - '+.tosky.club' # ToSky
   - '+.totheglory.im' # ToTheGlory
   - '+.tpb.monster' # The Pirate Bay
@@ -723,11 +731,13 @@ payload:
   - '+.ukpiratebay.org' # The Pirate Bay
   - '+.ultrahd.net' # UltraHD
   - '+.unwalled.cc' # Unwalled
+  - '+.unwalled.me' # Unwalled
   - '+.upload.cx' # ULCX
   - '+.upxin.net' # HDU
   - '+.usefultrash.net' # ABTorrents
   - '+.vclib.online' # VC-Lib
   - '+.venom.global' # TorrentsTD
+  - '+.vidlox.mom' # World-torrent
   - '+.vidlox.run' # World-torrent
   - '+.vidlox.ws' # World-torrent
   - '+.vsthouse.org' # VSTHouse
@@ -737,13 +747,16 @@ payload:
   - '+.vsttorrentz.net' # VST Torrentz
   - '+.whu.pt' # 珞樱-WHUPT
   - '+.wiiii.dpdns.org' # LongPT
+  - '+.wikibox.mom' # World-torrent
   - '+.wikibox.run' # World-torrent
   - '+.wikibox.ws' # World-torrent
   - '+.wintersakura.net' # WinterSakura
+  - '+.workino.mom' # World-torrent
   - '+.workino.run' # World-torrent
   - '+.workino.ws' # World-torrent
   - '+.workisboring.net' # TorrentsTD
   - '+.world-in-hd.net' # WiHD
+  - '+.worldivx.mom' # World-torrent
   - '+.worldivx.run' # World-torrent
   - '+.worldivx.ws' # World-torrent
   - '+.wuji.me' # 0Magnet

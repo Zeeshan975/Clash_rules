@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-10 16:39:34 UTC
-# Total Rules: 299
+# Updated: 2026-12-11 17:54:06 UTC
+# Total Rules: 300
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -172,6 +172,7 @@ payload:
   - DOMAIN-SUFFIX,nebulance.io # Nebulance
   - DOMAIN-SUFFIX,nexushd.org # NexusHD
   - DOMAIN-SUFFIX,nicept.net # NicePT
+  - DOMAIN-SUFFIX,nightbloom.cx # NightBloom
   - DOMAIN-SUFFIX,njtupt.top # 浦园
   - DOMAIN-SUFFIX,nordicbytes.org # NordicBytes
   - DOMAIN-SUFFIX,nordicq.org # NordicQuality
@@ -280,7 +281,7 @@ payload:
   - DOMAIN-SUFFIX,ubits.club # UBits
   - DOMAIN-SUFFIX,uhddolby.com # UHDDolby
   - DOMAIN-SUFFIX,ultrahd.net # UltraHD
-  - DOMAIN-SUFFIX,unwalled.cc # Unwalled
+  - DOMAIN-SUFFIX,unwalled.me # Unwalled
   - DOMAIN-SUFFIX,upload.cx # ULCX
   - DOMAIN-SUFFIX,upxin.net # HDU
   - DOMAIN-SUFFIX,usefultrash.net # ABTorrents
