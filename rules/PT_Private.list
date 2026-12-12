@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-11 17:54:06 UTC
-# Total Rules: 300
+# Updated: 2026-12-12 16:44:14 UTC
+# Total Rules: 302
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -127,6 +127,7 @@ DOMAIN-SUFFIX,hdupt.com # HDU
 DOMAIN-SUFFIX,hdvideo.top # HDVideo
 DOMAIN-SUFFIX,hdwing.org # HDChina
 DOMAIN-SUFFIX,hellenic-hd.cc # HELLENIC-HD
+DOMAIN-SUFFIX,hellohk.me # 开着玩PT
 DOMAIN-SUFFIX,hhanclub.net # 憨憨
 DOMAIN-SUFFIX,hitpt.com # 百川PT
 DOMAIN-SUFFIX,homiehelpdesk.net # HomieHelpdesk
@@ -134,6 +135,7 @@ DOMAIN-SUFFIX,hqmusic.info # HQMusic
 DOMAIN-SUFFIX,htpt.cc # 海棠PT
 DOMAIN-SUFFIX,hudbt.hust.edu.cn # 蝴蝶-HUDBT
 DOMAIN-SUFFIX,hxpt.org # 好学
+DOMAIN-SUFFIX,ibukifuko.tech # 开着玩PT
 DOMAIN-SUFFIX,infinityhd.net # InfinityHD
 DOMAIN-SUFFIX,iptorrents.com # IPTorrents
 DOMAIN-SUFFIX,jpopsuki.eu # JPopSuki
