@@ -4923,13 +4923,16 @@
     "schema": "NexusPHP",
     "isDead": false,
     "urls": [
+      "https://our.kelu.ovh/"
+    ],
+    "legacyUrls": [
       "https://our.kelu.one/"
     ],
-    "legacyUrls": [],
     "activeDomains": [
-      "our.kelu.one"
+      "kelu.ovh"
     ],
     "allDomains": [
+      "kelu.ovh",
       "our.kelu.one"
     ]
   },

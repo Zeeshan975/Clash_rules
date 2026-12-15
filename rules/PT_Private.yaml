@@ -1,6 +1,6 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-14 17:06:10 UTC
+# Updated: 2026-12-15 21:26:52 UTC
 # Total Rules: 302
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
@@ -144,6 +144,7 @@ payload:
   - DOMAIN-SUFFIX,kamept.com # KamePT
   - DOMAIN-SUFFIX,karagarga.in # KaraGarga
   - DOMAIN-SUFFIX,keepfrds.com # PT@KEEPFRDS
+  - DOMAIN-SUFFIX,kelu.ovh # Kelu
   - DOMAIN-SUFFIX,kufei.org # 库非
   - DOMAIN-SUFFIX,kufirc.com # kufirc
   - DOMAIN-SUFFIX,lajidui.top # lajidui
@@ -185,7 +186,6 @@ payload:
   - DOMAIN-SUFFIX,open.cd # OpenCD
   - DOMAIN-SUFFIX,orpheus.network # Orpheus
   - DOMAIN-SUFFIX,oshen.win # OshenPT
-  - DOMAIN-SUFFIX,our.kelu.one # Kelu
   - DOMAIN-SUFFIX,ourbits.club # OurBits
   - DOMAIN-SUFFIX,ourhelp.club # OurBits
   - DOMAIN-SUFFIX,pandapt.net # PandaPT

@@ -1,6 +1,6 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-14 17:06:10 UTC
+# Updated: 2026-12-15 21:26:52 UTC
 # Total Domains: 454
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
@@ -195,6 +195,7 @@ payload:
   - '+.karagarga.in' # KaraGarga
   - '+.kattracker.com' # kickasstorrents.ws
   - '+.keepfrds.com' # PT@KEEPFRDS
+  - '+.kelu.ovh' # Kelu
   - '+.kick4ss.com' # kickasstorrents.ws
   - '+.kickass.torrentbay.st' # kickasstorrents.to
   - '+.kickass.torrentsbay.org' # kickasstorrents.to
@@ -267,7 +268,6 @@ payload:
   - '+.opensharing.org' # OpenSharing
   - '+.orpheus.network' # Orpheus
   - '+.oshen.win' # OshenPT
-  - '+.our.kelu.one' # Kelu
   - '+.ourbits.club' # OurBits
   - '+.ourhelp.club' # OurBits
   - '+.oxtorrent8.cc' # World-torrent

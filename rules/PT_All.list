@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-14 17:06:10 UTC
-# Total Rules: 804
+# Updated: 2026-12-15 21:26:52 UTC
+# Total Rules: 805
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -324,6 +324,7 @@ DOMAIN-SUFFIX,katcr.io # kickasstorrents.ws
 DOMAIN-SUFFIX,katcr.to # kickasstorrents.to
 DOMAIN-SUFFIX,kattracker.com # kickasstorrents.ws
 DOMAIN-SUFFIX,keepfrds.com # PT@KEEPFRDS
+DOMAIN-SUFFIX,kelu.ovh # Kelu
 DOMAIN-SUFFIX,kick4ss.com # kickasstorrents.ws
 DOMAIN-SUFFIX,kickass-kat.com # kickasstorrents.ws
 DOMAIN-SUFFIX,kickass.gg # kickasstorrents.ws

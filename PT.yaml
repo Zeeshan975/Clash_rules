@@ -1,6 +1,6 @@
 # PT Sites & Trackers (Active Private & Public)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-14 17:06:10 UTC
+# Updated: 2026-12-15 21:26:52 UTC
 # Total Rules: 454
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
@@ -195,6 +195,7 @@ payload:
   - DOMAIN-SUFFIX,karagarga.in # KaraGarga
   - DOMAIN-SUFFIX,kattracker.com # kickasstorrents.ws
   - DOMAIN-SUFFIX,keepfrds.com # PT@KEEPFRDS
+  - DOMAIN-SUFFIX,kelu.ovh # Kelu
   - DOMAIN-SUFFIX,kick4ss.com # kickasstorrents.ws
   - DOMAIN-SUFFIX,kickass.torrentbay.st # kickasstorrents.to
   - DOMAIN-SUFFIX,kickass.torrentsbay.org # kickasstorrents.to
@@ -267,7 +268,6 @@ payload:
   - DOMAIN-SUFFIX,opensharing.org # OpenSharing
   - DOMAIN-SUFFIX,orpheus.network # Orpheus
   - DOMAIN-SUFFIX,oshen.win # OshenPT
-  - DOMAIN-SUFFIX,our.kelu.one # Kelu
   - DOMAIN-SUFFIX,ourbits.club # OurBits
   - DOMAIN-SUFFIX,ourhelp.club # OurBits
   - DOMAIN-SUFFIX,oxtorrent8.cc # World-torrent
