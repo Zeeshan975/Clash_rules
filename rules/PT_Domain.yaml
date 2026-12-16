@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-15 21:26:52 UTC
-# Total Domains: 454
+# Updated: 2026-12-16 13:20:14 UTC
+# Total Domains: 455
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -25,6 +25,7 @@ payload:
   - '+.52pt.site' # 52PT
   - '+.7mag.net' # 0Magnet
   - '+.8ci.li' # 0Magnet
+  - '+.97q.org' # 97D
   - '+.acg.rip' # ACG.RIP
   - '+.agsvpt.cn' # AGSVPT
   - '+.agsvpt.com' # AGSVPT

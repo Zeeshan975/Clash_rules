@@ -289,6 +289,29 @@
     ]
   },
   {
+    "id": "97d",
+    "name": "97D",
+    "aka": [],
+    "description": "97D is a Public BitTorrent index for 3X Asian and international media",
+    "tags": [
+      "成人",
+      "XXX"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://97q.org/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "97q.org"
+    ],
+    "allDomains": [
+      "97q.org"
+    ]
+  },
+  {
     "id": "abtorrents",
     "name": "ABTorrents",
     "aka": [
