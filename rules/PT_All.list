@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-16 13:20:14 UTC
-# Total Rules: 806
+# Updated: 2026-12-17 08:15:29 UTC
+# Total Rules: 846
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -36,11 +36,18 @@ DOMAIN-SUFFIX,25img.com # U3C3
 DOMAIN-SUFFIX,2xfree.org # 2xFree
 DOMAIN-SUFFIX,521.best # 凤凰PT
 DOMAIN-SUFFIX,525968.xyz # 大宝剑
+DOMAIN-SUFFIX,529075.xyz # 52BT
+DOMAIN-SUFFIX,529076.xyz # 52BT
+DOMAIN-SUFFIX,52btbt.icu # 52BT
 DOMAIN-SUFFIX,52movie.top # 52movie
 DOMAIN-SUFFIX,52pt.site # 52PT
 DOMAIN-SUFFIX,6mag.net # 0Magnet
 DOMAIN-SUFFIX,6tor.org # RuTor
 DOMAIN-SUFFIX,7mag.net # 0Magnet
+DOMAIN-SUFFIX,8800591.xyz # 磁力猫
+DOMAIN-SUFFIX,8800592.xyz # 磁力猫
+DOMAIN-SUFFIX,8800593.xyz # 磁力猫
+DOMAIN-SUFFIX,8800594.xyz # 磁力猫
 DOMAIN-SUFFIX,8ci.li # 0Magnet
 DOMAIN-SUFFIX,97q.org # 97D
 DOMAIN-SUFFIX,9mag.net # 0Magnet
@@ -54,6 +61,9 @@ DOMAIN-SUFFIX,aither.cc # Aither
 DOMAIN-SUFFIX,aling.de # alingPT
 DOMAIN-SUFFIX,alpharatio.cc # AlphaRatio
 DOMAIN-SUFFIX,anibt.net # Anibt
+DOMAIN-SUFFIX,aniliberty.top # Anilibria
+DOMAIN-SUFFIX,anilibria.top # Anilibria
+DOMAIN-SUFFIX,anilibria.tv # Anilibria
 DOMAIN-SUFFIX,animebytes.tv # AnimeBytes
 DOMAIN-SUFFIX,animeclipse.com # AnimeClipse
 DOMAIN-SUFFIX,animelovers.club # ANIMELOVERS
@@ -99,6 +109,17 @@ DOMAIN-SUFFIX,brokenstones.is # BrokenStones
 DOMAIN-SUFFIX,bt.byr.cn # 北邮人-BYRBT
 DOMAIN-SUFFIX,bt.etree.org # BT.etree
 DOMAIN-SUFFIX,bt.neu6.edu.cn # 六维空间
+DOMAIN-SUFFIX,btmulu.asia # BTdirectory
+DOMAIN-SUFFIX,btmulu.beauty # BTdirectory
+DOMAIN-SUFFIX,btmulu.cfd # BTdirectory
+DOMAIN-SUFFIX,btmulu.cyou # BTdirectory
+DOMAIN-SUFFIX,btmulu.digital # BTdirectory
+DOMAIN-SUFFIX,btmulu.help # BTdirectory
+DOMAIN-SUFFIX,btmulu.live # BTdirectory
+DOMAIN-SUFFIX,btmulu.one # BTdirectory
+DOMAIN-SUFFIX,btmulu.pw # BTdirectory
+DOMAIN-SUFFIX,btmulu.quest # BTdirectory
+DOMAIN-SUFFIX,btmulu.work # BTdirectory
 DOMAIN-SUFFIX,btschool.club # BTSCHOOL
 DOMAIN-SUFFIX,btschool.net # BTSCHOOL
 DOMAIN-SUFFIX,bwtorrents.cc # BWT
@@ -137,6 +158,7 @@ DOMAIN-SUFFIX,cinemageddon.net # Cinemageddon
 DOMAIN-SUFFIX,cinematik.net # Cinematik
 DOMAIN-SUFFIX,cinemaz.to # CinemaZ
 DOMAIN-SUFFIX,clearjav.com # ClearJAV
+DOMAIN-SUFFIX,clmclm.com # 磁力猫
 DOMAIN-SUFFIX,cnlang.org # 国语视界
 DOMAIN-SUFFIX,cnscg.club # 圣城家园PT
 DOMAIN-SUFFIX,colapt.com # 可乐
@@ -171,6 +193,16 @@ DOMAIN-SUFFIX,dicmusic.com # DICMusic
 DOMAIN-SUFFIX,digitalcore.club # DigitalCore
 DOMAIN-SUFFIX,dirtybytes.net # DirtyBytes
 DOMAIN-SUFFIX,discfan.net # DiscFan
+DOMAIN-SUFFIX,divxtotal.cat # DivxTotal
+DOMAIN-SUFFIX,divxtotal.fi # DivxTotal
+DOMAIN-SUFFIX,divxtotal.foo # DivxTotal
+DOMAIN-SUFFIX,divxtotal.io # DivxTotal
+DOMAIN-SUFFIX,divxtotal.mov # DivxTotal
+DOMAIN-SUFFIX,divxtotal.ms # DivxTotal
+DOMAIN-SUFFIX,divxtotal.pl # DivxTotal
+DOMAIN-SUFFIX,divxtotal.wf # DivxTotal
+DOMAIN-SUFFIX,divxtotal.win # DivxTotal
+DOMAIN-SUFFIX,divxtotal.zip # DivxTotal
 DOMAIN-SUFFIX,dragonhd.xyz # 龍之家
 DOMAIN-SUFFIX,dreadvault.org # DreadVault
 DOMAIN-SUFFIX,dstudio.me # Depth Studio
@@ -189,6 +221,7 @@ DOMAIN-SUFFIX,empornium.sx # Empornium
 DOMAIN-SUFFIX,emu-warez.com # eMuwarez
 DOMAIN-SUFFIX,emuwarez.com # eMuwarez
 DOMAIN-SUFFIX,emuwarez.it # eMuwarez
+DOMAIN-SUFFIX,epublibre.org # EpubLibre
 DOMAIN-SUFFIX,et8.org # TorrentCCF
 DOMAIN-SUFFIX,exhentai.org # E-Hentai
 DOMAIN-SUFFIX,exoticaz.to # ExoticaZ
@@ -293,6 +326,7 @@ DOMAIN-SUFFIX,hdwing.org # HDChina
 DOMAIN-SUFFIX,hdzone.me # HDZone
 DOMAIN-SUFFIX,hellenic-hd.cc # HELLENIC-HD
 DOMAIN-SUFFIX,hellohk.me # 开着玩PT
+DOMAIN-SUFFIX,hhan.club # 憨憨
 DOMAIN-SUFFIX,hhanclub.net # 憨憨
 DOMAIN-SUFFIX,hhanclub.top # 憨憨
 DOMAIN-SUFFIX,hitpt.com # 百川PT
@@ -348,6 +382,8 @@ DOMAIN-SUFFIX,kickasstorrents.unblockninja.com # kickasstorrents.to
 DOMAIN-SUFFIX,kimoji.club # KIMOJI
 DOMAIN-SUFFIX,kkat.net # kickasstorrents.ws
 DOMAIN-SUFFIX,kkickass.com # kickasstorrents.ws
+DOMAIN-SUFFIX,knaben.eu # Knaben
+DOMAIN-SUFFIX,knaben.org # Knaben
 DOMAIN-SUFFIX,kufei.org # 库非
 DOMAIN-SUFFIX,kufirc.com # kufirc
 DOMAIN-SUFFIX,lajidui.top # lajidui
@@ -380,6 +416,7 @@ DOMAIN-SUFFIX,luminarr.me # Luminarr
 DOMAIN-SUFFIX,lztr.me # LzTr
 DOMAIN-SUFFIX,m-team.cc # M-Team - TP
 DOMAIN-SUFFIX,m-team.io # M-Team - TP
+DOMAIN-SUFFIX,magnetcatcat.com # 磁力猫
 DOMAIN-SUFFIX,magnetdownload.com # MagnetDownload
 DOMAIN-SUFFIX,magnetz.eu # Magnetz
 DOMAIN-SUFFIX,marchcms.org # March-Media
@@ -535,6 +572,7 @@ DOMAIN-SUFFIX,rutracker.net # RuTracker.org
 DOMAIN-SUFFIX,rutracker.nl # RuTracker.org
 DOMAIN-SUFFIX,rutracker.org # RuTracker.org
 DOMAIN-SUFFIX,rutracker.ru # RuTracker.RU
+DOMAIN-SUFFIX,samaritano.cc # Samaritano
 DOMAIN-SUFFIX,sanpro.pw # 伞
 DOMAIN-SUFFIX,sbpt.link # SBPT
 DOMAIN-SUFFIX,scenefz.me # SpeedApp
@@ -567,8 +605,10 @@ DOMAIN-SUFFIX,sportscult.org # SportsCult
 DOMAIN-SUFFIX,springsunday.net # SpringSunday
 DOMAIN-SUFFIX,star-space.net # 星空
 DOMAIN-SUFFIX,sts.tw # STSPT
+DOMAIN-SUFFIX,subsplease.org # SubsPlease
 DOMAIN-SUFFIX,sugoimusic.me # SugoiMusic
 DOMAIN-SUFFIX,sunnypt.top # Sunny
+DOMAIN-SUFFIX,superbits.cc # Superbits
 DOMAIN-SUFFIX,superbits.org # Superbits
 DOMAIN-SUFFIX,t-baozi.cc # 包子
 DOMAIN-SUFFIX,t-pb.org # TheRARBG

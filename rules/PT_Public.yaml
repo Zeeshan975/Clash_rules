@@ -1,7 +1,7 @@
 # Public BT & Torrent Indexers
 # Description: Public torrent search and tracker sites (e.g. 1337x, Nyaa, E-Hentai)
-# Updated: 2026-12-16 13:20:14 UTC
-# Total Rules: 153
+# Updated: 2026-12-17 08:15:29 UTC
+# Total Rules: 171
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -15,11 +15,18 @@ payload:
   - DOMAIN-SUFFIX,16mag.net # 0Magnet
   - DOMAIN-SUFFIX,1cili.com # 0Magnet
   - DOMAIN-SUFFIX,25img.com # U3C3
+  - DOMAIN-SUFFIX,529075.xyz # 52BT
+  - DOMAIN-SUFFIX,529076.xyz # 52BT
   - DOMAIN-SUFFIX,7mag.net # 0Magnet
+  - DOMAIN-SUFFIX,8800591.xyz # 磁力猫
+  - DOMAIN-SUFFIX,8800592.xyz # 磁力猫
+  - DOMAIN-SUFFIX,8800593.xyz # 磁力猫
+  - DOMAIN-SUFFIX,8800594.xyz # 磁力猫
   - DOMAIN-SUFFIX,8ci.li # 0Magnet
   - DOMAIN-SUFFIX,97q.org # 97D
   - DOMAIN-SUFFIX,acg.rip # ACG.RIP
   - DOMAIN-SUFFIX,anibt.net # Anibt
+  - DOMAIN-SUFFIX,aniliberty.top # Anilibria
   - DOMAIN-SUFFIX,animeclipse.com # AnimeClipse
   - DOMAIN-SUFFIX,animetosho.org # AnimeTosho
   - DOMAIN-SUFFIX,anirena.com # AniRena
@@ -35,15 +42,23 @@ payload:
   - DOMAIN-SUFFIX,blueroms.ws # BlueRoms
   - DOMAIN-SUFFIX,bosk.cc # sosulki
   - DOMAIN-SUFFIX,bt.etree.org # BT.etree
+  - DOMAIN-SUFFIX,btmulu.beauty # BTdirectory
+  - DOMAIN-SUFFIX,btmulu.cfd # BTdirectory
+  - DOMAIN-SUFFIX,btmulu.cyou # BTdirectory
+  - DOMAIN-SUFFIX,btmulu.help # BTdirectory
+  - DOMAIN-SUFFIX,btmulu.live # BTdirectory
   - DOMAIN-SUFFIX,byrutgame.org # Byrutor
   - DOMAIN-SUFFIX,catorrent.net # Catorrent
   - DOMAIN-SUFFIX,cili.info # 0Magnet
   - DOMAIN-SUFFIX,cili.uk # 0Magnet
+  - DOMAIN-SUFFIX,clmclm.com # 磁力猫
   - DOMAIN-SUFFIX,com.br # PornoTorrent
   - DOMAIN-SUFFIX,crackingpatching.com # CrackingPatching
   - DOMAIN-SUFFIX,damag.net # DaMagNet
   - DOMAIN-SUFFIX,darkfox8.cc # World-torrent
+  - DOMAIN-SUFFIX,divxtotal.foo # DivxTotal
   - DOMAIN-SUFFIX,e-hentai.org # E-Hentai
+  - DOMAIN-SUFFIX,epublibre.org # EpubLibre
   - DOMAIN-SUFFIX,exhentai.org # E-Hentai
   - DOMAIN-SUFFIX,ext.to # EXT Torrents
   - DOMAIN-SUFFIX,extranet.torrentbay.st # EXT Torrents
@@ -68,11 +83,13 @@ payload:
   - DOMAIN-SUFFIX,kickasstorrents.proxyninja.org # kickasstorrents.to
   - DOMAIN-SUFFIX,kkat.net # kickasstorrents.ws
   - DOMAIN-SUFFIX,kkickass.com # kickasstorrents.ws
+  - DOMAIN-SUFFIX,knaben.org # Knaben
   - DOMAIN-SUFFIX,limetorrents.fun # LimeTorrents
   - DOMAIN-SUFFIX,limetorrents.torrentbay.st # LimeTorrents
   - DOMAIN-SUFFIX,limetorrents.torrentsbay.org # LimeTorrents
   - DOMAIN-SUFFIX,linuxtracker.org # LinuxTracker
   - DOMAIN-SUFFIX,looptorrent.net # VST Torrentz
+  - DOMAIN-SUFFIX,magnetcatcat.com # 磁力猫
   - DOMAIN-SUFFIX,magnetdownload.com # MagnetDownload
   - DOMAIN-SUFFIX,magnetz.eu # Magnetz
   - DOMAIN-SUFFIX,megapeer.vip # MegaPeer
@@ -105,6 +122,7 @@ payload:
   - DOMAIN-SUFFIX,sharkibox.ws # World-torrent
   - DOMAIN-SUFFIX,showrss.info # showRSS
   - DOMAIN-SUFFIX,skidrowrepack.com # SkidrowRepack
+  - DOMAIN-SUFFIX,subsplease.org # SubsPlease
   - DOMAIN-SUFFIX,theaudiobookbay.se # AudioBook Bay
   - DOMAIN-SUFFIX,thehiddenbay.com # The Pirate Bay
   - DOMAIN-SUFFIX,thekat.cc # kickasstorrents.ws

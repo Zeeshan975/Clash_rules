@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-16 13:20:14 UTC
-# Total Rules: 302
+# Updated: 2026-12-17 08:15:29 UTC
+# Total Rules: 305
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -129,6 +129,7 @@ payload:
   - DOMAIN-SUFFIX,hdwing.org # HDChina
   - DOMAIN-SUFFIX,hellenic-hd.cc # HELLENIC-HD
   - DOMAIN-SUFFIX,hellohk.me # 开着玩PT
+  - DOMAIN-SUFFIX,hhan.club # 憨憨
   - DOMAIN-SUFFIX,hhanclub.net # 憨憨
   - DOMAIN-SUFFIX,hitpt.com # 百川PT
   - DOMAIN-SUFFIX,homiehelpdesk.net # HomieHelpdesk
@@ -233,6 +234,7 @@ payload:
   - DOMAIN-SUFFIX,rousi.pro # Rousi Pro
   - DOMAIN-SUFFIX,rutracker.net # RuTracker.org
   - DOMAIN-SUFFIX,rutracker.org # RuTracker.org
+  - DOMAIN-SUFFIX,samaritano.cc # Samaritano
   - DOMAIN-SUFFIX,sbpt.link # SBPT
   - DOMAIN-SUFFIX,secret-cinema.pw # Secret Cinema
   - DOMAIN-SUFFIX,seedcore.net # SeedCore
@@ -250,6 +252,7 @@ payload:
   - DOMAIN-SUFFIX,springsunday.net # SpringSunday
   - DOMAIN-SUFFIX,star-space.net # 星空
   - DOMAIN-SUFFIX,sunnypt.top # Sunny
+  - DOMAIN-SUFFIX,superbits.cc # Superbits
   - DOMAIN-SUFFIX,superbits.org # Superbits
   - DOMAIN-SUFFIX,t-baozi.cc # 包子
   - DOMAIN-SUFFIX,tangpt.top # 躺平

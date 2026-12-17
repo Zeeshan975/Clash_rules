@@ -241,6 +241,54 @@
     ]
   },
   {
+    "id": "52bt",
+    "name": "52BT",
+    "aka": [],
+    "description": "52BT is a Public tracker for MOVIES / TV / MUSIC / GENERAL",
+    "tags": [
+      "综合"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://1czr17js.529075.xyz/",
+      "https://5dnq5vkq.529076.xyz/"
+    ],
+    "legacyUrls": [
+      "https://www.52btbt.icu/",
+      "https://kniqgmy2.529075.xyz/",
+      "https://h38jny4v.529076.xyz/",
+      "https://0i8durjc.529075.xyz/",
+      "https://ytow713o.529076.xyz/",
+      "https://wk98up47.529075.xyz/",
+      "https://8nxcbp6u.529076.xyz/",
+      "https://71zlavfb.529075.xyz/",
+      "https://ft28p1q8.529076.xyz/",
+      "https://ytxwhdnw.529076.xyz/",
+      "https://u5m2egbz.529076.xyz/",
+      "https://m31770xb.529075.xyz/",
+      "https://mpm8gwt5.529076.xyz/",
+      "https://4hedkwid.529075.xyz/",
+      "https://f108jg09.529076.xyz/",
+      "https://g6dvq6ii.529075.xyz/",
+      "https://rxc3rcm0.529076.xyz/",
+      "https://is290ll2.529075.xyz/",
+      "https://xrzocy76.529076.xyz/",
+      "https://8vney4ul.529075.xyz/",
+      "https://9e2bmuve.529075.xyz/"
+    ],
+    "activeDomains": [
+      "529075.xyz",
+      "529076.xyz"
+    ],
+    "allDomains": [
+      "529075.xyz",
+      "529076.xyz",
+      "52btbt.icu"
+    ]
+  },
+  {
     "id": "52movie",
     "name": "52movie",
     "aka": [],
@@ -534,6 +582,35 @@
     ],
     "allDomains": [
       "anibt.net"
+    ]
+  },
+  {
+    "id": "anilibria",
+    "name": "Anilibria",
+    "aka": [
+      "AniLiberty"
+    ],
+    "description": "Anilibria is a russian-language anime distribution platform (public)",
+    "tags": [
+      "动漫"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://aniliberty.top/"
+    ],
+    "legacyUrls": [
+      "https://anilibria.tv/",
+      "https://anilibria.top/"
+    ],
+    "activeDomains": [
+      "aniliberty.top"
+    ],
+    "allDomains": [
+      "aniliberty.top",
+      "anilibria.top",
+      "anilibria.tv"
     ]
   },
   {
@@ -1385,6 +1462,56 @@
     ],
     "allDomains": [
       "brokenstones.is"
+    ]
+  },
+  {
+    "id": "btdirectory",
+    "name": "BTdirectory",
+    "aka": [
+      "BT目录",
+      "btmulu"
+    ],
+    "description": "BTdirectory (BT目录) is a Public DHT Crawler",
+    "tags": [
+      "综合"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://www.btmulu.cyou/",
+      "https://btmulu.live/",
+      "https://www.btmulu.cfd/",
+      "https://www.btmulu.help/",
+      "https://www.btmulu.beauty/"
+    ],
+    "legacyUrls": [
+      "https://www.btmulu.asia/",
+      "https://www.btmulu.digital/",
+      "https://www.btmulu.pw/",
+      "https://www.btmulu.one/",
+      "https://btmulu.work/",
+      "https://www.btmulu.quest/"
+    ],
+    "activeDomains": [
+      "btmulu.beauty",
+      "btmulu.cfd",
+      "btmulu.cyou",
+      "btmulu.help",
+      "btmulu.live"
+    ],
+    "allDomains": [
+      "btmulu.asia",
+      "btmulu.beauty",
+      "btmulu.cfd",
+      "btmulu.cyou",
+      "btmulu.digital",
+      "btmulu.help",
+      "btmulu.live",
+      "btmulu.one",
+      "btmulu.pw",
+      "btmulu.quest",
+      "btmulu.work"
     ]
   },
   {
@@ -2555,6 +2682,49 @@
     ]
   },
   {
+    "id": "divxtotal",
+    "name": "DivxTotal",
+    "aka": [],
+    "description": "DivxTotal is a SPANISH public site for Movies, TV series and Software",
+    "tags": [
+      "影视",
+      "综合"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://divxtotal.foo/"
+    ],
+    "legacyUrls": [
+      "https://www.divxtotal.ms/",
+      "https://www.divxtotal.fi/",
+      "https://www.divxtotal.cat/",
+      "https://www.divxtotal.pl/",
+      "https://www.divxtotal.wf/",
+      "https://www.divxtotal.win/",
+      "https://www1.divxtotal.zip/",
+      "https://www2.divxtotal.zip/",
+      "https://www2.divxtotal.mov/",
+      "https://divxtotal.io/"
+    ],
+    "activeDomains": [
+      "divxtotal.foo"
+    ],
+    "allDomains": [
+      "divxtotal.cat",
+      "divxtotal.fi",
+      "divxtotal.foo",
+      "divxtotal.io",
+      "divxtotal.mov",
+      "divxtotal.ms",
+      "divxtotal.pl",
+      "divxtotal.wf",
+      "divxtotal.win",
+      "divxtotal.zip"
+    ]
+  },
+  {
     "id": "dmhy",
     "name": "動漫花園資源網",
     "aka": [
@@ -2829,6 +2999,30 @@
       "emu-warez.com",
       "emuwarez.com",
       "emuwarez.it"
+    ]
+  },
+  {
+    "id": "epublibre",
+    "name": "EpubLibre",
+    "aka": [],
+    "description": "EpubLibre is a Public site for Spanish-language ebooks (Más libros, Más libres)",
+    "tags": [
+      "电子书"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://www.epublibre.org/"
+    ],
+    "legacyUrls": [
+      "https://epublibre.org/"
+    ],
+    "activeDomains": [
+      "epublibre.org"
+    ],
+    "allDomains": [
+      "epublibre.org"
     ]
   },
   {
@@ -4343,15 +4537,18 @@
     "schema": "NexusPHP",
     "isDead": false,
     "urls": [
-      "https://hhanclub.net/"
+      "https://hhanclub.net/",
+      "https://hhan.club/"
     ],
     "legacyUrls": [
       "https://hhanclub.top/"
     ],
     "activeDomains": [
+      "hhan.club",
       "hhanclub.net"
     ],
     "allDomains": [
+      "hhan.club",
       "hhanclub.net",
       "hhanclub.top"
     ]
@@ -5096,6 +5293,33 @@
     ]
   },
   {
+    "id": "knaben",
+    "name": "Knaben",
+    "aka": [
+      "Knaben.eu"
+    ],
+    "description": "Knaben is a Public torrent meta-search engine",
+    "tags": [
+      "综合"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://knaben.org/"
+    ],
+    "legacyUrls": [
+      "https://knaben.eu/"
+    ],
+    "activeDomains": [
+      "knaben.org"
+    ],
+    "allDomains": [
+      "knaben.eu",
+      "knaben.org"
+    ]
+  },
+  {
     "id": "kufei",
     "name": "库非",
     "aka": [
@@ -5576,6 +5800,79 @@
     ],
     "allDomains": [
       "torrentmac.net"
+    ]
+  },
+  {
+    "id": "magnetcat",
+    "name": "磁力猫",
+    "aka": [
+      "Magnet Cat",
+      "MagnetCat"
+    ],
+    "description": "Magnet Cat is a Public Tracker for MOVIES / TV / GENERAL",
+    "tags": [
+      "综合"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://magnetcatcat.com/",
+      "https://clmclm.com/",
+      "https://u7ngg047.8800591.xyz/",
+      "https://iwnczqz9.8800592.xyz/",
+      "https://k1dmgrpo.8800593.xyz/",
+      "https://i5s2o6zc.8800594.xyz/"
+    ],
+    "legacyUrls": [
+      "https://h1nce2b5.8800591.xyz/",
+      "https://oxcz5mr1.8800592.xyz/",
+      "https://lv5rtav0.8800593.xyz/",
+      "https://ypbxaab6.8800594.xyz/",
+      "https://zcl69txv.8800591.xyz/",
+      "https://mnoc5g40.8800592.xyz/",
+      "https://vvxtg2gy.8800593.xyz/",
+      "https://1x3f6jqi.8800594.xyz/",
+      "https://18lryceh.8800591.xyz/",
+      "https://kkx5zcmu.8800592.xyz/",
+      "https://ibt72otb.8800593.xyz/",
+      "https://rag60oy1.8800594.xyz/",
+      "https://b6aidhan.8800591.xyz/",
+      "https://0ayvvwct.8800592.xyz/",
+      "https://sby3uegc.8800593.xyz/",
+      "https://70e0xqab.8800594.xyz/",
+      "https://5tyib0j0.8800591.xyz/",
+      "https://rxp35fpe.8800592.xyz/",
+      "https://8byg6vf0.8800593.xyz/",
+      "https://o4vpt0sw.8800594.xyz/",
+      "https://5vv5ha0z.8800591.xyz/",
+      "https://8ggojnwu.8800592.xyz/",
+      "https://e8zdvd91.8800593.xyz/",
+      "https://zr2pgx8x.8800594.xyz/",
+      "https://9gwf1eio.8800591.xyz/",
+      "https://s215j3wt.8800592.xyz/",
+      "https://blra74eg.8800593.xyz/",
+      "https://xjlv7dn5.8800594.xyz/",
+      "https://n2cklec9.8800591.xyz/",
+      "https://6p3fzz7t.8800592.xyz/",
+      "https://dbjh7j5s.8800593.xyz/",
+      "https://9564k96l.8800594.xyz/"
+    ],
+    "activeDomains": [
+      "8800591.xyz",
+      "8800592.xyz",
+      "8800593.xyz",
+      "8800594.xyz",
+      "clmclm.com",
+      "magnetcatcat.com"
+    ],
+    "allDomains": [
+      "8800591.xyz",
+      "8800592.xyz",
+      "8800593.xyz",
+      "8800594.xyz",
+      "clmclm.com",
+      "magnetcatcat.com"
     ]
   },
   {
@@ -8317,6 +8614,30 @@
     ]
   },
   {
+    "id": "samaritano",
+    "name": "Samaritano",
+    "aka": [
+      "SAM"
+    ],
+    "description": "Samaritano is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / GENERAL (UNIT3D)",
+    "tags": [
+      "综合"
+    ],
+    "type": "private",
+    "schema": "Unit3D",
+    "isDead": false,
+    "urls": [
+      "https://samaritano.cc/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "samaritano.cc"
+    ],
+    "allDomains": [
+      "samaritano.cc"
+    ]
+  },
+  {
     "id": "sanpro",
     "name": "伞",
     "aka": [],
@@ -8972,6 +9293,28 @@
     ]
   },
   {
+    "id": "subsplease",
+    "name": "SubsPlease",
+    "aka": [],
+    "description": "SubsPlease is a Public site for anime releases (HorribleSubs/Erai replacement)",
+    "tags": [
+      "动漫"
+    ],
+    "type": "public",
+    "schema": "",
+    "isDead": false,
+    "urls": [
+      "https://subsplease.org/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "subsplease.org"
+    ],
+    "allDomains": [
+      "subsplease.org"
+    ]
+  },
+  {
     "id": "sugoimusic",
     "name": "SugoiMusic",
     "aka": [
@@ -9036,13 +9379,16 @@
     "schema": "Rartracker",
     "isDead": false,
     "urls": [
-      "https://superbits.org/"
+      "https://superbits.org/",
+      "https://superbits.cc/"
     ],
     "legacyUrls": [],
     "activeDomains": [
+      "superbits.cc",
       "superbits.org"
     ],
     "allDomains": [
+      "superbits.cc",
       "superbits.org"
     ]
   },

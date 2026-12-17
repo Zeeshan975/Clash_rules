@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-16 13:20:14 UTC
-# Total Domains: 455
+# Updated: 2026-12-17 08:15:29 UTC
+# Total Domains: 476
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -22,8 +22,14 @@ payload:
   - '+.25img.com' # U3C3
   - '+.521.best' # 凤凰PT
   - '+.525968.xyz' # 大宝剑
+  - '+.529075.xyz' # 52BT
+  - '+.529076.xyz' # 52BT
   - '+.52pt.site' # 52PT
   - '+.7mag.net' # 0Magnet
+  - '+.8800591.xyz' # 磁力猫
+  - '+.8800592.xyz' # 磁力猫
+  - '+.8800593.xyz' # 磁力猫
+  - '+.8800594.xyz' # 磁力猫
   - '+.8ci.li' # 0Magnet
   - '+.97q.org' # 97D
   - '+.acg.rip' # ACG.RIP
@@ -34,6 +40,7 @@ payload:
   - '+.aling.de' # alingPT
   - '+.alpharatio.cc' # AlphaRatio
   - '+.anibt.net' # Anibt
+  - '+.aniliberty.top' # Anilibria
   - '+.animebytes.tv' # AnimeBytes
   - '+.animeclipse.com' # AnimeClipse
   - '+.animetosho.org' # AnimeTosho
@@ -66,6 +73,11 @@ payload:
   - '+.broadcasthe.net' # BroadcastTheNet
   - '+.brokenstones.is' # BrokenStones
   - '+.bt.etree.org' # BT.etree
+  - '+.btmulu.beauty' # BTdirectory
+  - '+.btmulu.cfd' # BTdirectory
+  - '+.btmulu.cyou' # BTdirectory
+  - '+.btmulu.help' # BTdirectory
+  - '+.btmulu.live' # BTdirectory
   - '+.btschool.club' # BTSCHOOL
   - '+.bwtorrents.cc' # BWT
   - '+.bwtorrents.tv' # BWT
@@ -87,6 +99,7 @@ payload:
   - '+.cinematik.net' # Cinematik
   - '+.cinemaz.to' # CinemaZ
   - '+.clearjav.com' # ClearJAV
+  - '+.clmclm.com' # 磁力猫
   - '+.colapt.com' # 可乐
   - '+.com.br' # PornoTorrent
   - '+.concertos.live' # Concertos
@@ -111,6 +124,7 @@ payload:
   - '+.digitalcore.club' # DigitalCore
   - '+.dirtybytes.net' # DirtyBytes
   - '+.discfan.net' # DiscFan
+  - '+.divxtotal.foo' # DivxTotal
   - '+.dragonhd.xyz' # 龍之家
   - '+.dreadvault.org' # DreadVault
   - '+.dstudio.me' # Depth Studio
@@ -121,6 +135,7 @@ payload:
   - '+.emparadise.rs' # Empornium
   - '+.empornium.sx' # Empornium
   - '+.emu-warez.com' # eMuwarez
+  - '+.epublibre.org' # EpubLibre
   - '+.et8.org' # TorrentCCF
   - '+.exhentai.org' # E-Hentai
   - '+.exoticaz.to' # ExoticaZ
@@ -180,6 +195,7 @@ payload:
   - '+.hdwing.org' # HDChina
   - '+.hellenic-hd.cc' # HELLENIC-HD
   - '+.hellohk.me' # 开着玩PT
+  - '+.hhan.club' # 憨憨
   - '+.hhanclub.net' # 憨憨
   - '+.hitpt.com' # 百川PT
   - '+.homiehelpdesk.net' # HomieHelpdesk
@@ -207,6 +223,7 @@ payload:
   - '+.kickasstorrents.proxyninja.org' # kickasstorrents.to
   - '+.kkat.net' # kickasstorrents.ws
   - '+.kkickass.com' # kickasstorrents.ws
+  - '+.knaben.org' # Knaben
   - '+.kufei.org' # 库非
   - '+.kufirc.com' # kufirc
   - '+.lajidui.top' # lajidui
@@ -227,6 +244,7 @@ payload:
   - '+.lztr.me' # LzTr
   - '+.m-team.cc' # M-Team - TP
   - '+.m-team.io' # M-Team - TP
+  - '+.magnetcatcat.com' # 磁力猫
   - '+.magnetdownload.com' # MagnetDownload
   - '+.magnetz.eu' # Magnetz
   - '+.marchcms.org' # March-Media
@@ -326,6 +344,7 @@ payload:
   - '+.rutracker.net' # RuTracker.org
   - '+.rutracker.org' # RuTracker.org
   - '+.rutracker.ru' # RuTracker.RU
+  - '+.samaritano.cc' # Samaritano
   - '+.sbpt.link' # SBPT
   - '+.secret-cinema.pw' # Secret Cinema
   - '+.seedcore.net' # SeedCore
@@ -348,7 +367,9 @@ payload:
   - '+.sportscult.org' # SportsCult
   - '+.springsunday.net' # SpringSunday
   - '+.star-space.net' # 星空
+  - '+.subsplease.org' # SubsPlease
   - '+.sunnypt.top' # Sunny
+  - '+.superbits.cc' # Superbits
   - '+.superbits.org' # Superbits
   - '+.t-baozi.cc' # 包子
   - '+.tangpt.top' # 躺平

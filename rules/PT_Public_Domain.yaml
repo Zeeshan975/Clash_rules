@@ -1,7 +1,7 @@
 # Public BT & Torrent Indexers (Domain Provider Format)
 # Description: Public torrent search and tracker sites (e.g. 1337x, Nyaa, E-Hentai)
-# Updated: 2026-12-16 13:20:14 UTC
-# Total Domains: 153
+# Updated: 2026-12-17 08:15:29 UTC
+# Total Domains: 171
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -15,11 +15,18 @@ payload:
   - '+.16mag.net' # 0Magnet
   - '+.1cili.com' # 0Magnet
   - '+.25img.com' # U3C3
+  - '+.529075.xyz' # 52BT
+  - '+.529076.xyz' # 52BT
   - '+.7mag.net' # 0Magnet
+  - '+.8800591.xyz' # 磁力猫
+  - '+.8800592.xyz' # 磁力猫
+  - '+.8800593.xyz' # 磁力猫
+  - '+.8800594.xyz' # 磁力猫
   - '+.8ci.li' # 0Magnet
   - '+.97q.org' # 97D
   - '+.acg.rip' # ACG.RIP
   - '+.anibt.net' # Anibt
+  - '+.aniliberty.top' # Anilibria
   - '+.animeclipse.com' # AnimeClipse
   - '+.animetosho.org' # AnimeTosho
   - '+.anirena.com' # AniRena
@@ -35,15 +42,23 @@ payload:
   - '+.blueroms.ws' # BlueRoms
   - '+.bosk.cc' # sosulki
   - '+.bt.etree.org' # BT.etree
+  - '+.btmulu.beauty' # BTdirectory
+  - '+.btmulu.cfd' # BTdirectory
+  - '+.btmulu.cyou' # BTdirectory
+  - '+.btmulu.help' # BTdirectory
+  - '+.btmulu.live' # BTdirectory
   - '+.byrutgame.org' # Byrutor
   - '+.catorrent.net' # Catorrent
   - '+.cili.info' # 0Magnet
   - '+.cili.uk' # 0Magnet
+  - '+.clmclm.com' # 磁力猫
   - '+.com.br' # PornoTorrent
   - '+.crackingpatching.com' # CrackingPatching
   - '+.damag.net' # DaMagNet
   - '+.darkfox8.cc' # World-torrent
+  - '+.divxtotal.foo' # DivxTotal
   - '+.e-hentai.org' # E-Hentai
+  - '+.epublibre.org' # EpubLibre
   - '+.exhentai.org' # E-Hentai
   - '+.ext.to' # EXT Torrents
   - '+.extranet.torrentbay.st' # EXT Torrents
@@ -68,11 +83,13 @@ payload:
   - '+.kickasstorrents.proxyninja.org' # kickasstorrents.to
   - '+.kkat.net' # kickasstorrents.ws
   - '+.kkickass.com' # kickasstorrents.ws
+  - '+.knaben.org' # Knaben
   - '+.limetorrents.fun' # LimeTorrents
   - '+.limetorrents.torrentbay.st' # LimeTorrents
   - '+.limetorrents.torrentsbay.org' # LimeTorrents
   - '+.linuxtracker.org' # LinuxTracker
   - '+.looptorrent.net' # VST Torrentz
+  - '+.magnetcatcat.com' # 磁力猫
   - '+.magnetdownload.com' # MagnetDownload
   - '+.magnetz.eu' # Magnetz
   - '+.megapeer.vip' # MegaPeer
@@ -105,6 +122,7 @@ payload:
   - '+.sharkibox.ws' # World-torrent
   - '+.showrss.info' # showRSS
   - '+.skidrowrepack.com' # SkidrowRepack
+  - '+.subsplease.org' # SubsPlease
   - '+.theaudiobookbay.se' # AudioBook Bay
   - '+.thehiddenbay.com' # The Pirate Bay
   - '+.thekat.cc' # kickasstorrents.ws
