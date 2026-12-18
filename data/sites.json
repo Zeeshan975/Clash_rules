@@ -10016,14 +10016,15 @@
     "isDead": false,
     "urls": [
       "https://torrentgalaxy.online/",
-      "https://torrentgalaxy.info/"
+      "https://torrentgalaxy.info/",
+      "https://torrentgalaxy.one/"
     ],
     "legacyUrls": [
-      "https://torrentgalaxy.one/",
       "https://torrentgalaxy.space/"
     ],
     "activeDomains": [
       "torrentgalaxy.info",
+      "torrentgalaxy.one",
       "torrentgalaxy.online"
     ],
     "allDomains": [
@@ -10782,6 +10783,32 @@
     ],
     "allDomains": [
       "upload.cx"
+    ]
+  },
+  {
+    "id": "v3x",
+    "name": "V3X",
+    "aka": [],
+    "description": "V3X is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
+    "tags": [
+      "综合",
+      "影视"
+    ],
+    "type": "private",
+    "schema": "AbstractPrivateSite",
+    "isDead": false,
+    "urls": [
+      "https://v3x.club/"
+    ],
+    "legacyUrls": [
+      "https://v3x.tw/"
+    ],
+    "activeDomains": [
+      "v3x.club"
+    ],
+    "allDomains": [
+      "v3x.club",
+      "v3x.tw"
     ]
   },
   {

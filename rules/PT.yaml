@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-17 08:15:29 UTC
-# Total Rules: 476
+# Updated: 2026-12-18 07:55:59 UTC
+# Total Rules: 478
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -405,6 +405,7 @@ payload:
   - DOMAIN-SUFFIX,torrentday.it # TorrentsTD
   - DOMAIN-SUFFIX,torrentday.me # TorrentsTD
   - DOMAIN-SUFFIX,torrentgalaxy.info # TorrentGalaxyClone
+  - DOMAIN-SUFFIX,torrentgalaxy.one # TorrentGalaxyClone
   - DOMAIN-SUFFIX,torrentgalaxy.online # TorrentGalaxyClone
   - DOMAIN-SUFFIX,torrenting.com # Torrenting
   - DOMAIN-SUFFIX,torrenting.me # Torrenting
@@ -444,6 +445,7 @@ payload:
   - DOMAIN-SUFFIX,upload.cx # ULCX
   - DOMAIN-SUFFIX,upxin.net # HDU
   - DOMAIN-SUFFIX,usefultrash.net # ABTorrents
+  - DOMAIN-SUFFIX,v3x.club # V3X
   - DOMAIN-SUFFIX,vclib.online # VC-Lib
   - DOMAIN-SUFFIX,vidlox.mom # World-torrent
   - DOMAIN-SUFFIX,vsthouse.ru # VSTHouse

@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-17 08:15:29 UTC
-# Total Domains: 476
+# Updated: 2026-12-18 07:55:59 UTC
+# Total Domains: 478
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -405,6 +405,7 @@ payload:
   - '+.torrentday.it' # TorrentsTD
   - '+.torrentday.me' # TorrentsTD
   - '+.torrentgalaxy.info' # TorrentGalaxyClone
+  - '+.torrentgalaxy.one' # TorrentGalaxyClone
   - '+.torrentgalaxy.online' # TorrentGalaxyClone
   - '+.torrenting.com' # Torrenting
   - '+.torrenting.me' # Torrenting
@@ -444,6 +445,7 @@ payload:
   - '+.upload.cx' # ULCX
   - '+.upxin.net' # HDU
   - '+.usefultrash.net' # ABTorrents
+  - '+.v3x.club' # V3X
   - '+.vclib.online' # VC-Lib
   - '+.vidlox.mom' # World-torrent
   - '+.vsthouse.ru' # VSTHouse

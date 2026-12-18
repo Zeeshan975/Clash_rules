@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites) (Domain Provider Format)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-17 08:15:29 UTC
-# Total Domains: 846
+# Updated: 2026-12-18 07:55:59 UTC
+# Total Domains: 848
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -779,6 +779,8 @@ payload:
   - '+.upload.cx' # ULCX
   - '+.upxin.net' # HDU
   - '+.usefultrash.net' # ABTorrents
+  - '+.v3x.club' # V3X
+  - '+.v3x.tw' # V3X
   - '+.vclib.online' # VC-Lib
   - '+.venom.global' # TorrentsTD
   - '+.vidlox.mom' # World-torrent
