@@ -7956,33 +7956,36 @@
   },
   {
     "id": "ptskit",
-    "name": "PTSkit",
+    "name": "StageAbove",
     "aka": [
+      "戏台之上",
+      "PTSkit",
       "拾刻"
     ],
-    "description": "短的是时间 长的是热爱",
+    "description": "戏台之上",
     "tags": [
       "短剧",
       "成人"
     ],
     "type": "private",
-    "schema": "NexusPHP",
+    "schema": "AbstractPrivateSite",
     "isDead": false,
     "urls": [
-      "https://www.ptskit.com/",
-      "https://www.ptskit.org/"
+      "https://www.stageabove.top/"
     ],
     "legacyUrls": [
+      "https://www.ptskit.com/",
+      "https://www.ptskit.org/",
       "https://www.ptskit.net/"
     ],
     "activeDomains": [
-      "ptskit.com",
-      "ptskit.org"
+      "stageabove.top"
     ],
     "allDomains": [
       "ptskit.com",
       "ptskit.net",
-      "ptskit.org"
+      "ptskit.org",
+      "stageabove.top"
     ]
   },
   {
