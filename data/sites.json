@@ -495,7 +495,7 @@
     "aka": [
       "ATH"
     ],
-    "description": "",
+    "description": "Aither is a Private Torrent Tracker for Movies / TV / FANRES.",
     "tags": [
       "影视"
     ],
@@ -715,7 +715,9 @@
     "id": "animez",
     "name": "AnimeZ",
     "aka": [
-      "AnimeTorrents"
+      "AnimeTorrents",
+      "AZ",
+      "AnT"
     ],
     "description": "AnimeZ (ex-AnimeTorrents) is a Private Torrent Tracker for ANIME / MANGA",
     "tags": [
@@ -786,7 +788,8 @@
     "id": "anthelion",
     "name": "Anthelion",
     "aka": [
-      "ANT"
+      "ANT",
+      "TehConnection"
     ],
     "description": "Anthelion (ANT) is a Private site for MOVIES",
     "tags": [
@@ -960,7 +963,7 @@
     "aka": [
       "A4K"
     ],
-    "description": "",
+    "description": "AURA4K is a Private Torrent Tracker for UHD Movies & TV Shows.",
     "tags": [
       "综合"
     ],
@@ -1393,7 +1396,7 @@
     "aka": [
       "BLU"
     ],
-    "description": "",
+    "description": "Blutopia is a Private Torrent Tracker for Movies / TV / FANRES / ProRes Trailers.",
     "tags": [
       "影视",
       "综合"
@@ -1540,7 +1543,8 @@
     "id": "btschool",
     "name": "BTSCHOOL",
     "aka": [
-      "学校"
+      "学校",
+      "BTS"
     ],
     "description": "汇聚每一个人的影响力",
     "tags": [
@@ -1704,8 +1708,10 @@
   {
     "id": "capybarabr",
     "name": "CapybaraBR",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "CBR"
+    ],
+    "description": "CapybaraBR is a Brazilian Private Torrent Tracker for General Releases.",
     "tags": [
       "巴西"
     ],
@@ -1983,7 +1989,9 @@
   {
     "id": "cinemageddon",
     "name": "Cinemageddon",
-    "aka": [],
+    "aka": [
+      "CG"
+    ],
     "description": "Cinemageddon is a Private Torrent Tracker for B-movies",
     "tags": [
       "影视"
@@ -2008,7 +2016,7 @@
     "aka": [
       "tik"
     ],
-    "description": "",
+    "description": "Cinematik is a Private Torrent Tracker for classic, art-house and rare films.",
     "tags": [
       "影视,原盘"
     ],
@@ -2053,7 +2061,9 @@
   {
     "id": "clearjav",
     "name": "ClearJAV",
-    "aka": [],
+    "aka": [
+      "CJAV"
+    ],
     "description": "",
     "tags": [
       "成人",
@@ -2527,7 +2537,8 @@
     "id": "desitorrents",
     "name": "DesiTorrents",
     "aka": [
-      "Desitorrents"
+      "Desitorrents",
+      "DT"
     ],
     "description": "DesiTorrents is an INDIAN Private Torrent Tracker for MOVIES / TV",
     "tags": [
@@ -3190,7 +3201,9 @@
   {
     "id": "femdomcult",
     "name": "Femdomcult",
-    "aka": [],
+    "aka": [
+      "FDC"
+    ],
     "description": "Femdomcult is a Private Torrent Tracker for FETISH 3X",
     "tags": [
       "成人",
@@ -3663,7 +3676,7 @@
     "aka": [
       "HF"
     ],
-    "description": "",
+    "description": "HappyFappy is a Private Torrent Tracker for XXX Releases.",
     "tags": [
       "成人"
     ],
@@ -3787,9 +3800,10 @@
     "name": "HDArea",
     "aka": [
       "高清视界",
-      "好大"
+      "好大",
+      "HDA"
     ],
-    "description": "",
+    "description": "HDArea is a Chinese Private HD Tracker for Movies, TV, Animation, Docs and Sport.",
     "tags": [
       "影视",
       "综合"
@@ -3891,7 +3905,8 @@
     "aka": [
       "HDWinG",
       "HDW",
-      "瓷器"
+      "瓷器",
+      "HDC"
     ],
     "description": "高清影音人士分享乐园",
     "tags": [
@@ -3925,7 +3940,7 @@
     "aka": [
       "城市"
     ],
-    "description": "",
+    "description": "HDCity is a Chinese Private HD Tracker.",
     "tags": [
       "综合",
       "影视"
@@ -4010,7 +4025,8 @@
     "name": "UHDDolby",
     "aka": [
       "高清杜比",
-      "HD Dolby"
+      "HD Dolby",
+      "HDD"
     ],
     "description": "高清杜比",
     "tags": [
@@ -4064,7 +4080,8 @@
     "id": "hdfans",
     "name": "HDFans",
     "aka": [
-      "红豆饭"
+      "红豆饭",
+      "HDF"
     ],
     "description": "与志同道合之人前行 分享更多值得珍藏的资源",
     "tags": [
@@ -4089,9 +4106,11 @@
     "id": "hdhome",
     "name": "HDHome",
     "aka": [
-      "家园"
+      "家园",
+      "HDH",
+      "HDBiger"
     ],
-    "description": "",
+    "description": "HDHome is a Chinese Private Torrent Tracker for HD Content.",
     "tags": [
       "影视",
       "综合"
@@ -4114,7 +4133,8 @@
     "id": "hdkylin",
     "name": "HDKylin",
     "aka": [
-      "麒麟"
+      "麒麟",
+      "HDK"
     ],
     "description": "与志同道合之人前行 分享更多值得珍藏的资源",
     "tags": [
@@ -4215,7 +4235,9 @@
   {
     "id": "hdroute",
     "name": "HDRoute",
-    "aka": [],
+    "aka": [
+      "HDR"
+    ],
     "description": "HDRoute - 高清影视资源站点",
     "tags": [
       "影视",
@@ -4313,7 +4335,8 @@
     "name": "HDTime",
     "aka": [
       "时间",
-      "时光"
+      "时光",
+      "HDT"
     ],
     "description": "HDTime, time to forever!",
     "tags": [
@@ -4526,9 +4549,10 @@
     "id": "hhanclub",
     "name": "憨憨",
     "aka": [
-      "HHanClub"
+      "HHanClub",
+      "HHC"
     ],
-    "description": "",
+    "description": "HHanClub is a Chinese Private Torrent Tracker for General Releases.",
     "tags": [
       "电影",
       "电视剧"
@@ -5008,8 +5032,10 @@
   {
     "id": "jptv4us",
     "name": "JPTV4us",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "JPTV4"
+    ],
+    "description": "JPTV4us is a Japanese Private Torrent Tracker for Movies / TV / Music / General.",
     "tags": [
       "综合"
     ],
@@ -5110,7 +5136,8 @@
     "name": "PT@KEEPFRDS",
     "aka": [
       "FRDS",
-      "朋友"
+      "朋友",
+      "KeepFRDS"
     ],
     "description": "KEEP FRIENDS 专注于小而美的分享，给大家带来更多更优的视听体验。 Let us keep friends forever!",
     "tags": [
@@ -5399,7 +5426,8 @@
     "id": "lajidui",
     "name": "lajidui",
     "aka": [
-      "垃圾堆"
+      "垃圾堆",
+      "LJD"
     ],
     "description": "极致文件共享体验",
     "tags": [
@@ -5425,7 +5453,9 @@
   {
     "id": "latteam",
     "name": "LAT-Team",
-    "aka": [],
+    "aka": [
+      "LT"
+    ],
     "description": "LAT-Team is a UNIT3D Private Torrent Tracker for Latin content.",
     "tags": [
       "西班牙语"
@@ -5447,7 +5477,9 @@
   {
     "id": "learnflakes",
     "name": "LearnFlakes",
-    "aka": [],
+    "aka": [
+      "LF"
+    ],
     "description": "LearnFlakes is a Private Torrent Tracker for CERTIFICATE / TRAINING E-LEARNING（IT 认证与在线培训课程）",
     "tags": [
       "学习"
@@ -5470,7 +5502,9 @@
     "id": "lemonhd",
     "name": "LemonHD",
     "aka": [
-      "柠檬不酸"
+      "柠檬不酸",
+      "LHD",
+      "LeagueHD"
     ],
     "description": "柠檬不酸",
     "tags": [
@@ -5493,7 +5527,11 @@
   {
     "id": "lemonhdnet",
     "name": "柠檬不甜",
-    "aka": [],
+    "aka": [
+      "LHD",
+      "LemonHD",
+      "LeagueHD"
+    ],
     "description": "柠檬不甜",
     "tags": [
       "综合"
@@ -5644,7 +5682,9 @@
   {
     "id": "losslessclub",
     "name": "LosslessClub",
-    "aka": [],
+    "aka": [
+      "LC"
+    ],
     "description": "LosslessClub is a RUSSIAN Private Torrent Tracker for High Quality Music（无损音乐）",
     "tags": [
       "音乐"
@@ -5738,7 +5778,8 @@
     "id": "luminarr",
     "name": "Luminarr",
     "aka": [
-      "LUME"
+      "LUME",
+      "LM"
     ],
     "description": "Luminarr is a Private Torrent Tracker for MOVIES / TV",
     "tags": [
@@ -5921,7 +5962,8 @@
     "id": "march",
     "name": "March-Media",
     "aka": [
-      "三月传媒"
+      "三月传媒",
+      "Duckboobee.org"
     ],
     "description": "分享所爱，开放交流",
     "tags": [
@@ -6228,7 +6270,8 @@
     "name": "M-Team - TP",
     "aka": [
       "MTeam",
-      "馒头"
+      "馒头",
+      "MT"
     ],
     "description": "综合性网站，有分享率要求",
     "tags": [
@@ -6385,7 +6428,8 @@
     "id": "myspleen",
     "name": "MySpleen",
     "aka": [
-      "MSP"
+      "MSP",
+      "MS"
     ],
     "description": "MySpleen is a Private Torrent Tracker for TV / COMEDY / ANIMATION / 80-90’S VHS NOSTALGIA",
     "tags": [
@@ -6456,7 +6500,8 @@
     "id": "nebulance",
     "name": "Nebulance",
     "aka": [
-      "NBL"
+      "NBL",
+      "TtN"
     ],
     "description": "Nebulance is a Private site. At Nebulance we will change the way you think about TV.",
     "tags": [
@@ -6575,7 +6620,8 @@
     "id": "nicept",
     "name": "NicePT",
     "aka": [
-      "老师"
+      "老师",
+      "NPT"
     ],
     "description": "老师",
     "tags": [
@@ -6730,8 +6776,10 @@
   {
     "id": "nordicquality",
     "name": "NordicQuality",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "NQ"
+    ],
+    "description": "NordicQuality is a Nordic Private Torrent Tracker for HD / Movies / TV / General.",
     "tags": [
       "北欧"
     ],
@@ -7232,7 +7280,9 @@
   {
     "id": "phoenixproject",
     "name": "Phoenix Project",
-    "aka": [],
+    "aka": [
+      "PP"
+    ],
     "description": "Phoenix Project is a Private MacOS software tracker",
     "tags": [
       "软件",
@@ -7256,7 +7306,8 @@
     "id": "piggo",
     "name": "Piggo",
     "aka": [
-      "猪猪"
+      "猪猪",
+      "PG"
     ],
     "description": "猪猪网",
     "tags": [
@@ -7788,7 +7839,8 @@
     "name": "PTHome",
     "aka": [
       "PT之家",
-      "铂金家"
+      "铂金家",
+      "PTH"
     ],
     "description": "分享至美 高清之家",
     "tags": [
@@ -8039,7 +8091,9 @@
   {
     "id": "ptzone",
     "name": "PTzone",
-    "aka": [],
+    "aka": [
+      "PTZ"
+    ],
     "description": "分享地带！",
     "tags": [
       "影视",
@@ -8243,7 +8297,8 @@
     "name": "Redacted",
     "aka": [
       "RED",
-      "红"
+      "红",
+      "PassTheHeadPhones"
     ],
     "description": "Redacted is a music-focused private tracker",
     "tags": [
@@ -8297,7 +8352,10 @@
     "id": "reelflix",
     "name": "ReelFliX",
     "aka": [
-      "RFX"
+      "RFX",
+      "RF",
+      "LegacyHD",
+      "HD4FREE"
     ],
     "description": "Keep it Reel",
     "tags": [
@@ -8426,8 +8484,10 @@
   {
     "id": "rockethd",
     "name": "RocketHD",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "RHD"
+    ],
+    "description": "RocketHD is a German Private Torrent Tracker for Movies / TV.",
     "tags": [
       "影视",
       "综合"
@@ -8863,8 +8923,10 @@
   {
     "id": "shareisland",
     "name": "ShareIsland",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "SI"
+    ],
+    "description": "ShareIsland is an Italian Private Torrent Tracker for Movies / Music / General Releases.",
     "tags": [
       "影视",
       "综合"
@@ -8980,7 +9042,9 @@
     "name": "葡萄",
     "aka": [
       "PuTao",
-      "SJTU"
+      "SJTU",
+      "GPT",
+      "GrapePT"
     ],
     "description": "Free Share, Join us",
     "tags": [
@@ -9347,7 +9411,8 @@
     "name": "Sunny",
     "aka": [
       "SunnyPT",
-      "阳光"
+      "阳光",
+      "SPT"
     ],
     "description": "The Ultimate File Sharing Experience",
     "tags": [
@@ -9371,7 +9436,9 @@
   {
     "id": "superbits",
     "name": "Superbits",
-    "aka": [],
+    "aka": [
+      "SB"
+    ],
     "description": "Sveriges största bittorrent tracker.",
     "tags": [
       "综合",
@@ -9447,7 +9514,9 @@
   {
     "id": "teamhd",
     "name": "TeamHD",
-    "aka": [],
+    "aka": [
+      "THD"
+    ],
     "description": "TeamHD is a RUSSIAN Private Torrent Tracker for HD MOVIES / TV",
     "tags": [
       "影视"
@@ -9679,7 +9748,8 @@
     "id": "thevault",
     "name": "TheVault",
     "aka": [
-      "TV"
+      "TV",
+      "TVCK"
     ],
     "description": "TheVault (TVBZ) is a Private Torrent Tracker for BUSINESS / MARKETING E-LEARNING",
     "tags": [
@@ -9703,7 +9773,8 @@
     "id": "tjupt",
     "name": "北洋园PT",
     "aka": [
-      "北洋园"
+      "北洋园",
+      "TP"
     ],
     "description": "TJUPT是天津市首个、全国前列的校园Private Tracker，建立于2010年，",
     "tags": [
@@ -10453,8 +10524,8 @@
       "综合"
     ],
     "type": "public",
-    "schema": "Torznab",
-    "isDead": false,
+    "schema": "",
+    "isDead": true,
     "urls": [
       "https://tr4ker.net/"
     ],
@@ -10469,7 +10540,9 @@
   {
     "id": "trancetraffic",
     "name": "TranceTraffic",
-    "aka": [],
+    "aka": [
+      "TT"
+    ],
     "description": "TranceTraffic is a Private Torrent Tracker for MUSIC（Trance 电子音乐）",
     "tags": [
       "音乐"
@@ -10561,7 +10634,9 @@
   {
     "id": "tvvault",
     "name": "TV-Vault",
-    "aka": [],
+    "aka": [
+      "TVV"
+    ],
     "description": "TV-Vault is a private tracker for classic television shows (XML search API only).",
     "tags": [
       "电视剧"
@@ -10586,7 +10661,7 @@
     "aka": [
       "幼儿园"
     ],
-    "description": "",
+    "description": "U2 is a Chinese Private Torrent Tracker dedicated to Anime.",
     "tags": [
       "影视",
       "动漫"
@@ -10966,9 +11041,10 @@
     "id": "wintersakura",
     "name": "WinterSakura",
     "aka": [
-      "冬樱"
+      "冬樱",
+      "WS"
     ],
-    "description": "",
+    "description": "WinterSakura is a Chinese Private Torrent Tracker for Movies / TV / General Releases.",
     "tags": [
       "电影",
       "电视剧"

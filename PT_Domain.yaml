@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-19 07:39:18 UTC
-# Total Domains: 477
+# Updated: 2026-12-20 07:48:46 UTC
+# Total Domains: 476
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -428,7 +428,6 @@ payload:
   - '+.totheglory.im' # ToTheGlory
   - '+.tpb.party' # The Pirate Bay
   - '+.tpb.proxyninja.org' # The Pirate Bay
-  - '+.tr4ker.net' # TR4KER
   - '+.trancetraffic.com' # TranceTraffic
   - '+.tu88.men' # TU88
   - '+.turkseed.com' # TURKSEED
