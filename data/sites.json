@@ -522,8 +522,8 @@
       "影视"
     ],
     "type": "private",
-    "schema": "NexusPHP",
-    "isDead": false,
+    "schema": "",
+    "isDead": true,
     "urls": [
       "https://pt.aling.de/"
     ],
@@ -1323,6 +1323,33 @@
     ]
   },
   {
+    "id": "bithdtv",
+    "name": "Bit-HDTV",
+    "aka": [
+      "BHDTV",
+      "BiT-HDTV"
+    ],
+    "description": "Bit-HDTV is a Private HD Torrent Tracker for MOVIES / TV / AUDIO.",
+    "tags": [
+      "影视",
+      "音乐",
+      "综合"
+    ],
+    "type": "private",
+    "schema": "AbstractPrivateSite",
+    "isDead": false,
+    "urls": [
+      "https://www.bit-hdtv.com/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "bit-hdtv.com"
+    ],
+    "allDomains": [
+      "bit-hdtv.com"
+    ]
+  },
+  {
     "id": "bitporn",
     "name": "BitPorn",
     "aka": [],
@@ -1482,13 +1509,14 @@
     "schema": "",
     "isDead": false,
     "urls": [
+      "https://btmulu.net/",
       "https://www.btmulu.cyou/",
-      "https://btmulu.live/",
       "https://www.btmulu.cfd/",
       "https://www.btmulu.help/",
       "https://www.btmulu.beauty/"
     ],
     "legacyUrls": [
+      "https://btmulu.live/",
       "https://www.btmulu.asia/",
       "https://www.btmulu.digital/",
       "https://www.btmulu.pw/",
@@ -1501,7 +1529,7 @@
       "btmulu.cfd",
       "btmulu.cyou",
       "btmulu.help",
-      "btmulu.live"
+      "btmulu.net"
     ],
     "allDomains": [
       "btmulu.asia",
@@ -1511,6 +1539,7 @@
       "btmulu.digital",
       "btmulu.help",
       "btmulu.live",
+      "btmulu.net",
       "btmulu.one",
       "btmulu.pw",
       "btmulu.quest",
@@ -3448,11 +3477,13 @@
   },
   {
     "id": "geminitracker",
-    "name": "GeminiTracker",
+    "name": "G3MINI TR4CK3R",
     "aka": [
-      "G3MINI"
+      "G3MINI",
+      "GeminiTracker",
+      "GT"
     ],
-    "description": "",
+    "description": "G3MINI TR4CK3R is a French Private Torrent Tracker for MOVIES / TV / GENERAL.",
     "tags": [
       "影视",
       "综合"
@@ -5075,6 +5106,32 @@
     ],
     "allDomains": [
       "jptv.club"
+    ]
+  },
+  {
+    "id": "jptvts",
+    "name": "JPTVTS",
+    "aka": [
+      "Jptvts.us",
+      "JPTVTS.us"
+    ],
+    "description": "JPTVTS is a Private Torrent Tracker for Japanese TV shows and other media.",
+    "tags": [
+      "日剧",
+      "综艺"
+    ],
+    "type": "private",
+    "schema": "AbstractPrivateSite",
+    "isDead": false,
+    "urls": [
+      "https://jptvts.us/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "jptvts.us"
+    ],
+    "allDomains": [
+      "jptvts.us"
     ]
   },
   {
