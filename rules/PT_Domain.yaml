@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-21 08:39:55 UTC
-# Total Domains: 477
+# Updated: 2026-12-22 08:40:08 UTC
+# Total Domains: 479
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -42,6 +42,7 @@ payload:
   - '+.aniliberty.top' # Anilibria
   - '+.animebytes.tv' # AnimeBytes
   - '+.animeclipse.com' # AnimeClipse
+  - '+.animecove.moe' # AnimeCove
   - '+.animetosho.org' # AnimeTosho
   - '+.animez.to' # AnimeZ
   - '+.anirena.com' # AniRena
@@ -105,6 +106,7 @@ payload:
   - '+.concertos.live' # Concertos
   - '+.crabpt.vip' # CrabPt
   - '+.crackingpatching.com' # CrackingPatching
+  - '+.crumbs.wtf' # Crumbs
   - '+.cspt.cc' # 财神
   - '+.cspt.date' # 财神
   - '+.cspt.top' # 财神

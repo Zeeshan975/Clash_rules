@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites) (Domain Provider Format)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-21 08:39:55 UTC
-# Total Domains: 306
+# Updated: 2026-12-22 08:40:08 UTC
+# Total Domains: 308
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -20,6 +20,7 @@ payload:
   - '+.aither.cc' # Aither
   - '+.alpharatio.cc' # AlphaRatio
   - '+.animebytes.tv' # AnimeBytes
+  - '+.animecove.moe' # AnimeCove
   - '+.animez.to' # AnimeZ
   - '+.anthelion.me' # Anthelion
   - '+.audiences.me' # Audiences
@@ -57,6 +58,7 @@ payload:
   - '+.colapt.com' # 可乐
   - '+.concertos.live' # Concertos
   - '+.crabpt.vip' # CrabPt
+  - '+.crumbs.wtf' # Crumbs
   - '+.cspt.cc' # 财神
   - '+.cspt.date' # 财神
   - '+.cspt.top' # 财神

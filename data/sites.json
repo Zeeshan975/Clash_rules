@@ -662,6 +662,30 @@
     ]
   },
   {
+    "id": "animecove",
+    "name": "AnimeCove",
+    "aka": [
+      "AC"
+    ],
+    "description": "AnimeCove (AC) is a Private Torrent Tracker for ANIME",
+    "tags": [
+      "动漫"
+    ],
+    "type": "private",
+    "schema": "Unit3D",
+    "isDead": false,
+    "urls": [
+      "https://animecove.moe/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "animecove.moe"
+    ],
+    "allDomains": [
+      "animecove.moe"
+    ]
+  },
+  {
     "id": "animelovers",
     "name": "ANIMELOVERS",
     "aka": [
@@ -2274,6 +2298,28 @@
     ],
     "allDomains": [
       "crackingpatching.com"
+    ]
+  },
+  {
+    "id": "crumbs",
+    "name": "Crumbs",
+    "aka": [],
+    "description": "Crumbs is a Private Torrent Tracker for MUSIC",
+    "tags": [
+      "音乐"
+    ],
+    "type": "private",
+    "schema": "GazelleJSONAPI",
+    "isDead": false,
+    "urls": [
+      "https://crumbs.wtf/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "crumbs.wtf"
+    ],
+    "allDomains": [
+      "crumbs.wtf"
     ]
   },
   {

@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-21 08:39:55 UTC
-# Total Rules: 306
+# Updated: 2026-12-22 08:40:08 UTC
+# Total Rules: 308
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -19,6 +19,7 @@ DOMAIN-SUFFIX,aidoru-online.me # Aidoru!Online
 DOMAIN-SUFFIX,aither.cc # Aither
 DOMAIN-SUFFIX,alpharatio.cc # AlphaRatio
 DOMAIN-SUFFIX,animebytes.tv # AnimeBytes
+DOMAIN-SUFFIX,animecove.moe # AnimeCove
 DOMAIN-SUFFIX,animez.to # AnimeZ
 DOMAIN-SUFFIX,anthelion.me # Anthelion
 DOMAIN-SUFFIX,audiences.me # Audiences
@@ -56,6 +57,7 @@ DOMAIN-SUFFIX,clearjav.com # ClearJAV
 DOMAIN-SUFFIX,colapt.com # 可乐
 DOMAIN-SUFFIX,concertos.live # Concertos
 DOMAIN-SUFFIX,crabpt.vip # CrabPt
+DOMAIN-SUFFIX,crumbs.wtf # Crumbs
 DOMAIN-SUFFIX,cspt.cc # 财神
 DOMAIN-SUFFIX,cspt.date # 财神
 DOMAIN-SUFFIX,cspt.top # 财神
