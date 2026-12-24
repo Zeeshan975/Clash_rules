@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites) (Domain Provider Format)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-23 08:35:18 UTC
-# Total Domains: 308
+# Updated: 2026-12-24 08:34:10 UTC
+# Total Domains: 309
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -294,6 +294,7 @@ payload:
   - '+.usefultrash.net' # ABTorrents
   - '+.v3x.club' # V3X
   - '+.vclib.online' # VC-Lib
+  - '+.vultu.org' # vultu
   - '+.wiiii.dpdns.org' # LongPT
   - '+.wintersakura.net' # WinterSakura
   - '+.workisboring.net' # TorrentsTD

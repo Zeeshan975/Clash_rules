@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-23 08:35:18 UTC
-# Total Domains: 479
+# Updated: 2026-12-24 08:34:10 UTC
+# Total Domains: 480
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -451,6 +451,7 @@ payload:
   - '+.vidlox.mom' # World-torrent
   - '+.vsthouse.ru' # VSTHouse
   - '+.vstorrent.org' # VSTorrent
+  - '+.vultu.org' # vultu
   - '+.wiiii.dpdns.org' # LongPT
   - '+.wikibox.mom' # World-torrent
   - '+.wintersakura.net' # WinterSakura

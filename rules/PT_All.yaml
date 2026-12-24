@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-23 08:35:18 UTC
-# Total Rules: 854
+# Updated: 2026-12-24 08:34:10 UTC
+# Total Rules: 857
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -374,6 +374,7 @@ payload:
   - DOMAIN-SUFFIX,kickass.torrentsbay.org # kickasstorrents.to
   - DOMAIN-SUFFIX,kickass.ws # kickasstorrents.ws
   - DOMAIN-SUFFIX,kickasshydra.dev # kickasstorrents.ws
+  - DOMAIN-SUFFIX,kickasskat.org # kickasstorrents.ws
   - DOMAIN-SUFFIX,kickasst.net # kickasstorrents.ws
   - DOMAIN-SUFFIX,kickasstorrent.cr # kickasstorrents.to
   - DOMAIN-SUFFIX,kickasstorrents.abcproxy.org # kickasstorrents.to
@@ -632,6 +633,7 @@ payload:
   - DOMAIN-SUFFIX,thebyrut.org # Byrutor
   - DOMAIN-SUFFIX,thegeeks.click # TheGeeks
   - DOMAIN-SUFFIX,thehiddenbay.com # The Pirate Bay
+  - DOMAIN-SUFFIX,thekat.app # kickasstorrents.ws
   - DOMAIN-SUFFIX,thekat.cc # kickasstorrents.ws
   - DOMAIN-SUFFIX,thekat.nz # kickasstorrents.ws
   - DOMAIN-SUFFIX,thekat.se # kickasstorrents.ws
@@ -797,6 +799,7 @@ payload:
   - DOMAIN-SUFFIX,vstorrent.org # VSTorrent
   - DOMAIN-SUFFIX,vsttorrents.net # VST Torrentz
   - DOMAIN-SUFFIX,vsttorrentz.net # VST Torrentz
+  - DOMAIN-SUFFIX,vultu.org # vultu
   - DOMAIN-SUFFIX,whu.pt # 珞樱-WHUPT
   - DOMAIN-SUFFIX,wiiii.dpdns.org # LongPT
   - DOMAIN-SUFFIX,wikibox.mom # World-torrent

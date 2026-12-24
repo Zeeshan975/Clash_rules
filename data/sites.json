@@ -5367,7 +5367,9 @@
       "https://kat.li/",
       "https://kickass-kat.com/",
       "https://kickass.sh/",
-      "https://kickasshydra.dev/"
+      "https://kickasshydra.dev/",
+      "https://kickasskat.org/",
+      "https://thekat.app/"
     ],
     "activeDomains": [
       "kattracker.com",
@@ -5390,11 +5392,13 @@
       "kickass.sh",
       "kickass.ws",
       "kickasshydra.dev",
+      "kickasskat.org",
       "kickasst.net",
       "kickasstorrents.bz",
       "kickasstorrents.id",
       "kkat.net",
       "kkickass.com",
+      "thekat.app",
       "thekat.cc",
       "thekat.nz",
       "thekat.se"
@@ -11091,6 +11095,33 @@
       "looptorrent.net",
       "vsttorrents.net",
       "vsttorrentz.net"
+    ]
+  },
+  {
+    "id": "vultu",
+    "name": "vultu",
+    "aka": [
+      "VLT"
+    ],
+    "description": "vultu is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / ANIME / GAMES / MUSIC",
+    "tags": [
+      "影视",
+      "动漫",
+      "游戏",
+      "音乐"
+    ],
+    "type": "private",
+    "schema": "AbstractPrivateSite",
+    "isDead": false,
+    "urls": [
+      "https://vultu.org/"
+    ],
+    "legacyUrls": [],
+    "activeDomains": [
+      "vultu.org"
+    ],
+    "allDomains": [
+      "vultu.org"
     ]
   },
   {
