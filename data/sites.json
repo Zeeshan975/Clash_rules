@@ -1376,13 +1376,15 @@
   {
     "id": "bitporn",
     "name": "BitPorn",
-    "aka": [],
-    "description": "",
+    "aka": [
+      "Malacka"
+    ],
+    "description": "BitPorn (Malacka) is a HUNGARIAN Private Torrent Tracker for 3X",
     "tags": [
       "成人"
     ],
     "type": "private",
-    "schema": "Unit3D",
+    "schema": "AbstractPrivateSite",
     "isDead": false,
     "urls": [
       "https://bitporn.eu/"
@@ -1869,7 +1871,7 @@
       "影视"
     ],
     "type": "private",
-    "schema": "NexusPHP",
+    "schema": "mTorrent",
     "isDead": false,
     "urls": [
       "https://cangbao.ge/"
