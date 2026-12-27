@@ -1,6 +1,6 @@
 # Public BT & Torrent Indexers (Domain Provider Format)
 # Description: Public torrent search and tracker sites (e.g. 1337x, Nyaa, E-Hentai)
-# Updated: 2026-12-26 08:26:47 UTC
+# Updated: 2026-12-27 08:32:25 UTC
 # Total Domains: 171
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
@@ -55,7 +55,7 @@ payload:
   - '+.com.br' # PornoTorrent
   - '+.crackingpatching.com' # CrackingPatching
   - '+.damag.net' # DaMagNet
-  - '+.darkfox8.cc' # World-torrent
+  - '+.darkfox.rocks' # World-torrent
   - '+.divxtotal.foo' # DivxTotal
   - '+.e-hentai.org' # E-Hentai
   - '+.epublibre.org' # EpubLibre
@@ -106,7 +106,7 @@ payload:
   - '+.nyaa.wiki' # Nyaa
   - '+.onejav.com' # OneJAV
   - '+.opensharing.org' # OpenSharing
-  - '+.oxtorrent8.cc' # World-torrent
+  - '+.oxtorrent.rocks' # World-torrent
   - '+.pandacd.io' # PandaCD
   - '+.pc-torrents.games' # PC-torrent
   - '+.plugintorrent.com' # PluginTorrent
@@ -119,7 +119,7 @@ payload:
   - '+.sexy-pics.us' # Sexy-Pics
   - '+.shanaproject.com' # Shana Project
   - '+.share.dmhy.org' # 動漫花園資源網
-  - '+.sharkibox.ws' # World-torrent
+  - '+.sharkibox.mom' # World-torrent
   - '+.showrss.info' # showRSS
   - '+.skidrowrepack.com' # SkidrowRepack
   - '+.subsplease.org' # SubsPlease
@@ -153,17 +153,17 @@ payload:
   - '+.torrentmac.net' # Mac Torrents Download
   - '+.torrentparadise.cl' # Torrent Paradise
   - '+.torrents-csv.com' # Torrents-CSV
-  - '+.torrentsome276.com' # Torrentsome
-  - '+.torrenttip256.top' # Torrenttip
+  - '+.torrentsome278.com' # Torrentsome
+  - '+.torrenttip258.top' # Torrenttip
   - '+.tpb.party' # The Pirate Bay
   - '+.tpb.proxyninja.org' # The Pirate Bay
   - '+.u3c3.com' # U3C3
   - '+.u3c3u3c3u3c3.com' # U3C3
   - '+.uindex.org' # UIndex
-  - '+.vidlox.mom' # World-torrent
+  - '+.vidlox.rocks' # World-torrent
   - '+.vsthouse.ru' # VSTHouse
   - '+.vstorrent.org' # VSTorrent
-  - '+.wikibox.mom' # World-torrent
+  - '+.wikibox.rocks' # World-torrent
   - '+.workino.mom' # World-torrent
   - '+.worldivx.mom' # World-torrent
   - '+.wuji.me' # 0Magnet
