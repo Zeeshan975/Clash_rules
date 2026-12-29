@@ -1,7 +1,7 @@
 # Public BT & Torrent Indexers (Domain Provider Format)
 # Description: Public torrent search and tracker sites (e.g. 1337x, Nyaa, E-Hentai)
-# Updated: 2026-12-28 09:35:09 UTC
-# Total Domains: 171
+# Updated: 2026-12-29 09:19:29 UTC
+# Total Domains: 173
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -23,7 +23,7 @@ payload:
   - '+.8800593.xyz' # 磁力猫
   - '+.8800594.xyz' # 磁力猫
   - '+.8ci.li' # 0Magnet
-  - '+.97q.org' # 97D
+  - '+.97d.org' # 97D
   - '+.acg.rip' # ACG.RIP
   - '+.anibt.net' # Anibt
   - '+.aniliberty.top' # Anilibria
@@ -48,6 +48,7 @@ payload:
   - '+.btmulu.help' # BTdirectory
   - '+.btmulu.net' # BTdirectory
   - '+.byrutgame.org' # Byrutor
+  - '+.cangshu02.cc' # 97D
   - '+.catorrent.net' # Catorrent
   - '+.cili.info' # 0Magnet
   - '+.cili.uk' # 0Magnet
@@ -72,6 +73,7 @@ payload:
   - '+.freebfg.org' # BigFANGroup
   - '+.freejavtorrent.com' # Free JAV Torrent
   - '+.getmag.net' # 0Magnet
+  - '+.guale.cc' # 97D
   - '+.kattracker.com' # kickasstorrents.ws
   - '+.kick4ss.com' # kickasstorrents.ws
   - '+.kickass.torrentbay.st' # kickasstorrents.to

@@ -331,14 +331,23 @@
     "schema": "",
     "isDead": false,
     "urls": [
-      "https://97q.org/"
+      "https://cangshu02.cc/",
+      "https://guale.cc/",
+      "https://97d.org/"
     ],
-    "legacyUrls": [],
+    "legacyUrls": [
+      "https://97d.bet/"
+    ],
     "activeDomains": [
-      "97q.org"
+      "97d.org",
+      "cangshu02.cc",
+      "guale.cc"
     ],
     "allDomains": [
-      "97q.org"
+      "97d.bet",
+      "97d.org",
+      "cangshu02.cc",
+      "guale.cc"
     ]
   },
   {
@@ -3218,7 +3227,7 @@
       "xxx"
     ],
     "type": "private",
-    "schema": "Fappaizuri",
+    "schema": "AbstractPrivateSite",
     "isDead": false,
     "urls": [
       "https://www.fappaizuri.me/"
