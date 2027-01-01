@@ -1,7 +1,7 @@
 # PT Sites & Trackers (Active Private & Public) (Domain Provider Format)
 # Description: All active PT/BT sites and tracker domains
-# Updated: 2026-12-31 09:08:35 UTC
-# Total Domains: 481
+# Updated: 2027-01-01 09:32:14 UTC
+# Total Domains: 480
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -25,6 +25,7 @@ payload:
   - '+.529075.xyz' # 52BT
   - '+.529076.xyz' # 52BT
   - '+.52pt.site' # 52PT
+  - '+.599780.xyz' # 开着玩PT
   - '+.7mag.net' # 0Magnet
   - '+.8800591.xyz' # 磁力猫
   - '+.8800592.xyz' # 磁力猫
@@ -197,7 +198,6 @@ payload:
   - '+.hdvideo.top' # HDVideo
   - '+.hdwing.org' # HDChina
   - '+.hellenic-hd.cc' # HELLENIC-HD
-  - '+.hellohk.me' # 开着玩PT
   - '+.hhan.club' # 憨憨
   - '+.hhanclub.net' # 憨憨
   - '+.hitpt.com' # 百川PT
@@ -206,7 +206,6 @@ payload:
   - '+.htpt.cc' # 海棠PT
   - '+.hudbt.hust.edu.cn' # 蝴蝶-HUDBT
   - '+.hxpt.org' # 好学
-  - '+.ibukifuko.tech' # 开着玩PT
   - '+.infinityhd.net' # InfinityHD
   - '+.iptorrents.com' # IPTorrents
   - '+.jpopsuki.eu' # JPopSuki

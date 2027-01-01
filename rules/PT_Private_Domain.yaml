@@ -1,7 +1,7 @@
 # Private PT Trackers (Strictly Private Sites) (Domain Provider Format)
 # Description: Active private tracker sites only (recommended for DIRECT routing)
-# Updated: 2026-12-31 09:08:35 UTC
-# Total Domains: 308
+# Updated: 2027-01-01 09:32:14 UTC
+# Total Domains: 307
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -14,6 +14,7 @@ payload:
   - '+.521.best' # 凤凰PT
   - '+.525968.xyz' # 大宝剑
   - '+.52pt.site' # 52PT
+  - '+.599780.xyz' # 开着玩PT
   - '+.agsvpt.cn' # AGSVPT
   - '+.agsvpt.com' # AGSVPT
   - '+.aidoru-online.me' # Aidoru!Online
@@ -129,7 +130,6 @@ payload:
   - '+.hdvideo.top' # HDVideo
   - '+.hdwing.org' # HDChina
   - '+.hellenic-hd.cc' # HELLENIC-HD
-  - '+.hellohk.me' # 开着玩PT
   - '+.hhan.club' # 憨憨
   - '+.hhanclub.net' # 憨憨
   - '+.hitpt.com' # 百川PT
@@ -138,7 +138,6 @@ payload:
   - '+.htpt.cc' # 海棠PT
   - '+.hudbt.hust.edu.cn' # 蝴蝶-HUDBT
   - '+.hxpt.org' # 好学
-  - '+.ibukifuko.tech' # 开着玩PT
   - '+.infinityhd.net' # InfinityHD
   - '+.iptorrents.com' # IPTorrents
   - '+.jpopsuki.eu' # JPopSuki

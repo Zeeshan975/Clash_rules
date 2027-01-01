@@ -1,7 +1,7 @@
 # All PT/BT Domains (Including Legacy & Archived Sites) (Domain Provider Format)
 # Description: Comprehensive archive including historical domains and defunct sites
-# Updated: 2026-12-31 09:08:35 UTC
-# Total Domains: 805
+# Updated: 2027-01-01 09:32:14 UTC
+# Total Domains: 806
 # Source: https://github.com/pt-plugins/PT-depiler
 # Repo: https://github.com/Zeeshan975/Clash_rules
 #
@@ -42,6 +42,7 @@ payload:
   - '+.52btbt.icu' # 52BT
   - '+.52movie.top' # 52movie
   - '+.52pt.site' # 52PT
+  - '+.599780.xyz' # 开着玩PT
   - '+.6mag.net' # 0Magnet
   - '+.6tor.org' # RuTor
   - '+.7mag.net' # 0Magnet

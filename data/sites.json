@@ -4602,15 +4602,17 @@
     "schema": "NexusPHP",
     "isDead": false,
     "urls": [
+      "https://pt.599780.xyz/"
+    ],
+    "legacyUrls": [
       "https://pt.hellohk.me/",
       "https://pt.ibukifuko.tech/"
     ],
-    "legacyUrls": [],
     "activeDomains": [
-      "hellohk.me",
-      "ibukifuko.tech"
+      "599780.xyz"
     ],
     "allDomains": [
+      "599780.xyz",
       "hellohk.me",
       "ibukifuko.tech"
     ]
